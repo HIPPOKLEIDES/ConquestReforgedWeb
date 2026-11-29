@@ -161,6 +161,10 @@
   ],
   "discordWidget": "https://discordapp.com/widget?id=164052674637987840&theme=light",
   "fallbackThumb": "/assets/66f3135090de1709247c39a8_logo_small.avif",
+  "contests": {
+    "heroImage": "/assets/66f6cf4b618990253c412de4_showcase_medvsky_1.webp",
+    "discord": "https://discord.gg/ZagrZvn"
+  },
   "guideCategories": [
     {
       "slug": "building-guides",
@@ -190,9 +194,9 @@
     "rss": "/assets/rss-icon.webp"
   },
   "historia": {
-    "published": false,
+    "published": true,
     "releaseLine": "Coming to the Minecraft Marketplace · November 24",
-    "marketplaceUrl": "",
+    "marketplaceUrl": "https://www.minecraft.net/en-us/marketplace/pdp/conquest-studios/historia:-roman-mash--up/fb8c3f5d-bdb9-47d0-a07a-7b6b1e1429f9",
     "ctaComing": "Coming November 24",
     "ctaLive": "Get it on the Marketplace",
     "bpFile": "/downloads/historia-rome-addon.mcaddon",
