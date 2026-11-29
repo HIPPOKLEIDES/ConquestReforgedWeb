@@ -10,140 +10,260 @@
      "name": "Statue",
      "sub": "Augustus - Painted",
      "lore": "The visage of Rome's first and greatest preserved accurately.",
-     "img": "/assets/historia/cat/augustus_prima_porta_painted.webp"
+     "img": "/assets/historia/cat/augustus_prima_porta_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "domitian_painted",
      "name": "Statue",
      "sub": "Domitian - Painted",
      "lore": "The last Flavian Emperor's painted likeness.",
-     "img": "/assets/historia/cat/domitian_painted.webp"
+     "img": "/assets/historia/cat/domitian_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "juventas_painted",
      "name": "Statue",
      "sub": "Juventas - Painted",
      "lore": "Olympus' cupbearer in polychrome paint.",
-     "img": "/assets/historia/cat/juventas_painted.webp"
+     "img": "/assets/historia/cat/juventas_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "maenad_painted",
      "name": "Statue",
      "sub": "Maenad - Painted",
      "lore": "A dangerous follower of Bacchus in her mad dance.",
-     "img": "/assets/historia/cat/maenad_painted.webp"
+     "img": "/assets/historia/cat/maenad_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "nerva_painted",
      "name": "Statue",
      "sub": "Nerva - Painted",
      "lore": "The first, shortlived of the Good Emperors, in color for posterity.",
-     "img": "/assets/historia/cat/nerva_painted.webp"
+     "img": "/assets/historia/cat/nerva_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "nike_painted",
      "name": "Statue",
      "sub": "Nike of Samothrace - Painted",
      "lore": "A copy of Samothrace's Winged Victory in color.",
-     "img": "/assets/historia/cat/nike_painted.webp"
+     "img": "/assets/historia/cat/nike_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "senator_painted",
      "name": "Statue",
      "sub": "Senator - Painted",
      "lore": "A veristic portrayal of a senator from ages past.",
-     "img": "/assets/historia/cat/senator_painted.webp"
+     "img": "/assets/historia/cat/senator_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "venus_de_milo_painted",
      "name": "Statue",
      "sub": "Venus of Melos - Painted",
      "lore": "A copy of the famous Melian statue, painted to perfection.",
-     "img": "/assets/historia/cat/venus_de_milo_painted.webp"
+     "img": "/assets/historia/cat/venus_de_milo_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "venus_painted",
      "name": "Statue",
      "sub": "Venus - Painted",
      "lore": "A marble Venus, painted in color to bring her to life.",
-     "img": "/assets/historia/cat/venus_painted.webp"
+     "img": "/assets/historia/cat/venus_painted.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "augustus_prima_porta",
      "name": "Statue",
      "sub": "Augustus",
      "lore": "The emperor sculpted in the style of his statue at Prima Porta.",
-     "img": "/assets/historia/cat/augustus_prima_porta.webp"
+     "img": "/assets/historia/cat/augustus_prima_porta.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "domitian",
      "name": "Statue",
      "sub": "Domitian",
      "lore": "The Senate erased his name, but his statue still stands.",
-     "img": "/assets/historia/cat/domitian.webp"
+     "img": "/assets/historia/cat/domitian.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "juventas",
      "name": "Statue",
      "sub": "Juventas",
      "lore": "Goddess of youth and renewel, especially for youths' coming of age.",
-     "img": "/assets/historia/cat/juventas.webp"
+     "img": "/assets/historia/cat/juventas.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "maenad",
      "name": "Statue",
      "sub": "Maenad",
      "lore": "The Maenads worried the old guard of Rome, but their influence and fame grows.",
-     "img": "/assets/historia/cat/maenad.webp"
+     "img": "/assets/historia/cat/maenad.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "nerva",
      "name": "Statue",
      "sub": "Nerva",
      "lore": "Declared emperor by the Senate, Nerva marked the start of a long peace.",
-     "img": "/assets/historia/cat/nerva.webp"
+     "img": "/assets/historia/cat/nerva.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "nike",
      "name": "Statue",
      "sub": "Nike of Samothrace",
      "lore": "In fine Hellenistic style, this statue honors Victory incarnate.",
-     "img": "/assets/historia/cat/nike.webp"
+     "img": "/assets/historia/cat/nike.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "senator",
      "name": "Statue",
      "sub": "Senator",
      "lore": "A senator from the old days of the Republic, when the Senate still held real power.",
-     "img": "/assets/historia/cat/senator.webp"
+     "img": "/assets/historia/cat/senator.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "venus_de_milo",
      "name": "Statue",
      "sub": "Venus of Melos",
      "lore": "Alexandros of Antioch's most famous work, the original now in Melos.",
-     "img": "/assets/historia/cat/venus_de_milo.webp"
+     "img": "/assets/historia/cat/venus_de_milo.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "venus",
      "name": "Statue",
      "sub": "Venus",
      "lore": "The Goddess of Love, famous Romans such as the Julii claim her an ancestor.",
-     "img": "/assets/historia/cat/venus.webp"
+     "img": "/assets/historia/cat/venus.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "lion_sitting_statue",
      "name": "Statue",
      "sub": "Lion - Sitting",
      "lore": "",
-     "img": "/assets/historia/cat/lion_sitting_statue.webp"
+     "img": "/assets/historia/cat/lion_sitting_statue.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "lion_standing_statue",
      "name": "Statue",
      "sub": "Lion - Standing",
      "lore": "",
-     "img": "/assets/historia/cat/lion_standing_statue.webp"
+     "img": "/assets/historia/cat/lion_standing_statue.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -156,42 +276,78 @@
      "name": "Arch",
      "sub": "Brick - Round",
      "lore": "Best used to create 2 meter wide arches.",
-     "img": "/assets/historia/cat/double_arch_orange_brick.webp"
+     "img": "/assets/historia/cat/double_arch_orange_brick.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "round_arch_small",
      "name": "Arch",
      "sub": "Brick - Small - Round",
      "lore": "Arches reduced the necessary amount of material and strengthened walls.",
-     "img": "/assets/historia/cat/round_arch_small.webp"
+     "img": "/assets/historia/cat/round_arch_small.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "segmental_arch_half_large",
      "name": "Arch",
      "sub": "Brick - Segmental",
      "lore": "Featured more often in residential areas.",
-     "img": "/assets/historia/cat/segmental_arch_half_large.webp"
+     "img": "/assets/historia/cat/segmental_arch_half_large.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "segmental_arch_small",
      "name": "Arch",
      "sub": "Brick - Small - Segmental",
      "lore": "A different sort of arch developed by the Romans. Great for windows",
-     "img": "/assets/historia/cat/segmental_arch_small.webp"
+     "img": "/assets/historia/cat/segmental_arch_small.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sandstone_arch_window",
      "name": "Window",
      "sub": "Arch - Sandstone",
      "lore": "Can form 1.5 block tall windows when placed on top of slabs or stairs.",
-     "img": "/assets/historia/cat/sandstone_arch_window.webp"
+     "img": "/assets/historia/cat/sandstone_arch_window.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plaster_arch_window",
      "name": "Window",
      "sub": "Arch - Wood",
      "lore": "Can form 1.5 block tall windows when placed on top of slabs or stairs.",
-     "img": "/assets/historia/cat/plaster_arch_window.webp"
+     "img": "/assets/historia/cat/plaster_arch_window.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -204,175 +360,325 @@
      "name": "Column Base",
      "sub": "Round - Small - Red",
      "lore": "Used at the bottom of various types of columns.",
-     "img": "/assets/historia/cat/large_red_base.webp"
+     "img": "/assets/historia/cat/large_red_base.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_white_base",
      "name": "Column Base",
      "sub": "Round - Small - Marble",
      "lore": "Used at the bottom of various types of columns.",
-     "img": "/assets/historia/cat/large_white_base.webp"
+     "img": "/assets/historia/cat/large_white_base.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_marble_doric_bottom_h",
      "name": "Column Base",
      "sub": "Round - Small - Marble",
      "lore": "Used at the bottom of various types of columns.",
-     "img": "/assets/historia/cat/white_marble_doric_bottom_h.webp"
+     "img": "/assets/historia/cat/white_marble_doric_bottom_h.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_marble_doric_bottom",
      "name": "Column Base",
      "sub": "Small - Marble",
      "lore": "Used at the bottom of various types of columns.",
-     "img": "/assets/historia/cat/white_marble_doric_bottom.webp"
+     "img": "/assets/historia/cat/white_marble_doric_bottom.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_red_pillar",
      "name": "Column",
      "sub": "Red",
      "lore": "The Romans also painted their columns!",
-     "img": "/assets/historia/cat/large_red_pillar.webp"
+     "img": "/assets/historia/cat/large_red_pillar.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_red_pillar_entasis_1",
      "name": "Column",
      "sub": "Entasis 1 - Red",
      "lore": "For creating the effect where columns taper towards the top.",
-     "img": "/assets/historia/cat/large_red_pillar_entasis_1.webp"
+     "img": "/assets/historia/cat/large_red_pillar_entasis_1.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_red_pillar_entasis_2",
      "name": "Column",
      "sub": "Entasis 2 - Red",
      "lore": "For creating the effect where columns taper towards the top.",
-     "img": "/assets/historia/cat/large_red_pillar_entasis_2.webp"
+     "img": "/assets/historia/cat/large_red_pillar_entasis_2.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_white_pillar",
      "name": "Column",
      "sub": "White",
      "lore": "The essential part of any Roman monument.",
-     "img": "/assets/historia/cat/large_white_pillar.webp"
+     "img": "/assets/historia/cat/large_white_pillar.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_white_pillar_entasis_1",
      "name": "Column",
      "sub": "Entasis 1 - White",
      "lore": "For creating the effect where columns taper towards the top.",
-     "img": "/assets/historia/cat/large_white_pillar_entasis_1.webp"
+     "img": "/assets/historia/cat/large_white_pillar_entasis_1.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_white_pillar_entasis_2",
      "name": "Column",
      "sub": "Entasis 2 - White",
      "lore": "For creating the effect where columns taper towards the top.",
-     "img": "/assets/historia/cat/large_white_pillar_entasis_2.webp"
+     "img": "/assets/historia/cat/large_white_pillar_entasis_2.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plastered_column_red",
      "name": "Plastered Column",
      "sub": "Red",
      "lore": "",
-     "img": "/assets/historia/cat/plastered_column_red.webp"
+     "img": "/assets/historia/cat/plastered_column_red.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plastered_column",
      "name": "Plastered Column",
      "sub": "White",
      "lore": "",
-     "img": "/assets/historia/cat/plastered_column.webp"
+     "img": "/assets/historia/cat/plastered_column.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_marble_doric_pillar_h",
      "name": "Column",
      "sub": "Round - Small - Marble",
      "lore": "",
-     "img": "/assets/historia/cat/white_marble_doric_pillar_h.webp"
+     "img": "/assets/historia/cat/white_marble_doric_pillar_h.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_marble_doric_pillar",
      "name": "Column",
      "sub": "Small - Marble",
      "lore": "",
-     "img": "/assets/historia/cat/white_marble_doric_pillar.webp"
+     "img": "/assets/historia/cat/white_marble_doric_pillar.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_marble_doric_capital_h",
      "name": "Doric Capital",
      "sub": "Round - Small - Marble",
      "lore": "For columns of the first classical order. Considered the strongest and most stable order.",
-     "img": "/assets/historia/cat/white_marble_doric_capital_h.webp"
+     "img": "/assets/historia/cat/white_marble_doric_capital_h.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_marble_doric_capital",
      "name": "Doric Capital",
      "sub": "Small - Marble",
      "lore": "For columns of the first classical order. Considered the strongest and most stable order.",
-     "img": "/assets/historia/cat/white_marble_doric_capital.webp"
+     "img": "/assets/historia/cat/white_marble_doric_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_doric_capital",
      "name": "Doric Capital",
      "sub": "Marble",
      "lore": "For columns of the first classical order. Considered the strongest and most stable order.",
-     "img": "/assets/historia/cat/large_doric_capital.webp"
+     "img": "/assets/historia/cat/large_doric_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plastered_capital",
      "name": "Plastered Capital",
      "sub": "",
      "lore": "A simple Tuscan capital covered with plaster.",
-     "img": "/assets/historia/cat/plastered_capital.webp"
+     "img": "/assets/historia/cat/plastered_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_ionic_capital",
      "name": "Ionic Capital",
      "sub": "Painted - Round - Small",
      "lore": "For columns of the second classical order. For a more delicate look than the Doric order.",
-     "img": "/assets/historia/cat/polychrome_ionic_capital.webp"
+     "img": "/assets/historia/cat/polychrome_ionic_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_ionic_capital",
      "name": "Ionic Capital",
      "sub": "Large & Marble",
      "lore": "For columns of the second classical order. For a more delicate look than the Doric order.",
-     "img": "/assets/historia/cat/large_ionic_capital.webp"
+     "img": "/assets/historia/cat/large_ionic_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "marble_corinthian_capital",
      "name": "Corinthian Capital",
      "sub": "Marble",
      "lore": "For columns of the third classical order. Features sculpted acanthus leaves.",
-     "img": "/assets/historia/cat/marble_corinthian_capital.webp"
+     "img": "/assets/historia/cat/marble_corinthian_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sandstone_corinthian_capital",
      "name": "Corinthian Capital",
      "sub": "Sandstone",
      "lore": "For columns of the third classical order. Features sculpted acanthus leaves.",
-     "img": "/assets/historia/cat/sandstone_corinthian_capital.webp"
+     "img": "/assets/historia/cat/sandstone_corinthian_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "gold_corinthian_capital",
      "name": "Corinthian Capital",
      "sub": "Gold",
      "lore": "For columns of the third classical order. Features sculpted acanthus leaves.",
-     "img": "/assets/historia/cat/gold_corinthian_capital.webp"
+     "img": "/assets/historia/cat/gold_corinthian_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "black_corinthian_capital",
      "name": "Corinthian Capital",
      "sub": "Black",
      "lore": "For columns of the third classical order. Features sculpted acanthus leaves.",
-     "img": "/assets/historia/cat/black_corinthian_capital.webp"
+     "img": "/assets/historia/cat/black_corinthian_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "red_and_green_corinthian_capital",
      "name": "Corinthian Capital",
      "sub": "Red & Green",
      "lore": "For columns of the third classical order. Features sculpted acanthus leaves.",
-     "img": "/assets/historia/cat/red_and_green_corinthian_capital.webp"
+     "img": "/assets/historia/cat/red_and_green_corinthian_capital.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -385,77 +691,143 @@
      "name": "Cornice",
      "sub": "White - Plain",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/white_cornice_marble.webp"
+     "img": "/assets/historia/cat/white_cornice_marble.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "red_cornice_marble",
      "name": "Cornice",
      "sub": "Red - Plain",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/red_cornice_marble.webp"
+     "img": "/assets/historia/cat/red_cornice_marble.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "full_red_cornice_marble",
      "name": "Cornice",
      "sub": "Red - Alt",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/full_red_cornice_marble.webp"
+     "img": "/assets/historia/cat/full_red_cornice_marble.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "gold_cornice_marble",
      "name": "Cornice",
      "sub": "Gold - Plain",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/gold_cornice_marble.webp"
+     "img": "/assets/historia/cat/gold_cornice_marble.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "green_cornice_marble",
      "name": "Cornice",
      "sub": "Green - Plain",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/green_cornice_marble.webp"
+     "img": "/assets/historia/cat/green_cornice_marble.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "blue_cornice_marble",
      "name": "Cornice",
      "sub": "Blue - Plain",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/blue_cornice_marble.webp"
+     "img": "/assets/historia/cat/blue_cornice_marble.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "black_cornice_marble",
      "name": "Cornice",
      "sub": "Black - Plain",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/black_cornice_marble.webp"
+     "img": "/assets/historia/cat/black_cornice_marble.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cornice",
      "name": "Cornice",
      "sub": "",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/cornice.webp"
+     "img": "/assets/historia/cat/cornice.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cornice_corner",
      "name": "Cornice Corner",
      "sub": "",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/cornice_corner.webp"
+     "img": "/assets/historia/cat/cornice_corner.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cornice_edge",
      "name": "Cornice Edge",
      "sub": "",
      "lore": "Cornices typically went at the top of walls or columns just below the roof.",
-     "img": "/assets/historia/cat/cornice_edge.webp"
+     "img": "/assets/historia/cat/cornice_edge.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "entablature",
      "name": "Entablature",
      "sub": "",
      "lore": "The horizontal strip of stone that goes above the columns.",
-     "img": "/assets/historia/cat/entablature.webp"
+     "img": "/assets/historia/cat/entablature.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -468,42 +840,78 @@
      "name": "Arena Seats",
      "sub": "Block",
      "lore": "",
-     "img": "/assets/historia/cat/arena_seats_block.webp"
+     "img": "/assets/historia/cat/arena_seats_block.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "arena_seats_corner",
      "name": "Arena Seats",
      "sub": "Quarter",
      "lore": "",
-     "img": "/assets/historia/cat/arena_seats_corner.webp"
+     "img": "/assets/historia/cat/arena_seats_corner.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "arena_seats_quarter",
      "name": "Arena Seats",
      "sub": "Quarter",
      "lore": "",
-     "img": "/assets/historia/cat/arena_seats_quarter.webp"
+     "img": "/assets/historia/cat/arena_seats_quarter.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "arena_seats_slab",
      "name": "Arena Seats",
      "sub": "Slab",
      "lore": "",
-     "img": "/assets/historia/cat/arena_seats_slab.webp"
+     "img": "/assets/historia/cat/arena_seats_slab.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "arena_seats_vertical_slab",
      "name": "Arena Seats",
      "sub": "Vertical Slab",
      "lore": "",
-     "img": "/assets/historia/cat/arena_seats_vertical_slab.webp"
+     "img": "/assets/historia/cat/arena_seats_vertical_slab.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "arena_seats",
      "name": "Arena Seats",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/arena_seats.webp"
+     "img": "/assets/historia/cat/arena_seats.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -516,28 +924,52 @@
      "name": "Balustrade",
      "sub": "Balusters",
      "lore": "A stronger type of railing made of stone.",
-     "img": "/assets/historia/cat/balustrade_balusters.webp"
+     "img": "/assets/historia/cat/balustrade_balusters.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "balustrade_plinth_corner",
      "name": "Balustrade",
      "sub": "Plinth | Corner",
      "lore": "The dividing pedestals for balustrades, but at the corner.",
-     "img": "/assets/historia/cat/balustrade_plinth_corner.webp"
+     "img": "/assets/historia/cat/balustrade_plinth_corner.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "balustrade_plinth",
      "name": "Balustrade",
      "sub": "Plinth",
      "lore": "The dividing pedestals for balustrades.",
-     "img": "/assets/historia/cat/balustrade_plinth.webp"
+     "img": "/assets/historia/cat/balustrade_plinth.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_marble_rail",
      "name": "Railing",
      "sub": "Marble",
      "lore": "Chiseled in the style of a trellis.",
-     "img": "/assets/historia/cat/white_marble_rail.webp"
+     "img": "/assets/historia/cat/white_marble_rail.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -550,168 +982,312 @@
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Inner Corner",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_corner_inner.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_corner_inner.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_corner",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Slab Corner",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_corner.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_corner.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_edge_center",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Slab Edge Center",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_edge_center.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_edge_center.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_edge",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Slab Edge",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_edge.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_edge.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_large",
      "name": "Roof Tiles",
      "sub": "Large Imbrex and Tegulae - Slab",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_large.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_large.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_top_center",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Top Center",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_center.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_center.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_top_n",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Top End",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_n.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_n.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_top_ne",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Top Corner",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_ne.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_ne.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab_top_ns",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Top Straight",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_ns.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab_top_ns.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_slab",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Slab",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_slab.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_slab.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_small_2_corner",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Small Corner 2",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_small_2_corner.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_small_2_corner.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_small_2",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Small 2",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_small_2.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_small_2.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_small_corner_inner",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Small Inner Corner",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_small_corner_inner.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_small_corner_inner.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_small_corner",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Small Corner",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_small_corner.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_small_corner.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_small",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Small",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_small.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_small.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_stair_corner_inner",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Inner Corner Stair",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_corner_inner.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_corner_inner.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_stair_corner",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Corner Stair",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_corner.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_corner.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_stair_large_top_ns",
      "name": "Roof Tiles",
      "sub": "Large Imbrex and Tegulae - Top Straight Stair",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_large_top_ns.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_large_top_ns.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_stair_large",
      "name": "Roof Tiles",
      "sub": "Large Imbrex and Tegulae - Stair",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_large.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_large.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_stair_top_n",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Top End Stair",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_top_n.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_top_n.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_stair_top_ns",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Top Straight Stair",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_top_ns.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_stair_top_ns.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "imbrex_and_tegulae_stair",
      "name": "Roof Tiles",
      "sub": "Imbrex and Tegulae - Stair",
      "lore": "",
-     "img": "/assets/historia/cat/imbrex_and_tegulae_stair.webp"
+     "img": "/assets/historia/cat/imbrex_and_tegulae_stair.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "tegulae_slab",
      "name": "Roof Tiles",
      "sub": "Tegulae - Slab",
      "lore": "",
-     "img": "/assets/historia/cat/tegulae_slab.webp"
+     "img": "/assets/historia/cat/tegulae_slab.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "tegulae_slab_top_ns",
      "name": "Roof Tiles",
      "sub": "Tegulae - Top Straight",
      "lore": "",
-     "img": "/assets/historia/cat/tegulae_slab_top_ns.webp"
+     "img": "/assets/historia/cat/tegulae_slab_top_ns.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -724,147 +1300,273 @@
      "name": "Wooden Plank Stairs",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/wooden_plank_stairs.webp"
+     "img": "/assets/historia/cat/wooden_plank_stairs.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_railing",
      "name": "Wooden Railing",
      "sub": "",
      "lore": "Pairs naturally with wooden stairs.",
-     "img": "/assets/historia/cat/wooden_railing.webp"
+     "img": "/assets/historia/cat/wooden_railing.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "lintel_wooden",
      "name": "Lintel",
      "sub": "Wooden",
      "lore": "Supports the wall above doorways.",
-     "img": "/assets/historia/cat/lintel_wooden.webp"
+     "img": "/assets/historia/cat/lintel_wooden.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "post_small_wooden",
      "name": "Post",
      "sub": "Wooden - Small",
      "lore": "",
-     "img": "/assets/historia/cat/post_small_wooden.webp"
+     "img": "/assets/historia/cat/post_small_wooden.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "post_wooden",
      "name": "Door and Window Post",
      "sub": "Wooden",
      "lore": "The beams of wood supporting the wall and lintel above the doorway or window.",
-     "img": "/assets/historia/cat/post_wooden.webp"
+     "img": "/assets/historia/cat/post_wooden.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_lintel_large",
      "name": "Large Lintel",
      "sub": "Wooden",
      "lore": "Supports the wall above doorways.",
-     "img": "/assets/historia/cat/wooden_lintel_large.webp"
+     "img": "/assets/historia/cat/wooden_lintel_large.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "lintel_and_bracing",
      "name": "Lintel and Bracing",
      "sub": "",
      "lore": "For larger doorways or sturdy rails.",
-     "img": "/assets/historia/cat/lintel_and_bracing.webp"
+     "img": "/assets/historia/cat/lintel_and_bracing.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_shutter",
      "name": "Wooden Shutters",
      "sub": "",
      "lore": "A little barrier between the indoors and chaos outside.",
-     "img": "/assets/historia/cat/1x1_shutter.webp"
+     "img": "/assets/historia/cat/1x1_shutter.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plank_stack_covered",
      "name": "Plank Stack",
      "sub": "Covered",
      "lore": "",
-     "img": "/assets/historia/cat/plank_stack_covered.webp"
+     "img": "/assets/historia/cat/plank_stack_covered.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plank_stack_tall_covered",
      "name": "Plank Stack",
      "sub": "Tall - Covered",
      "lore": "",
-     "img": "/assets/historia/cat/plank_stack_tall_covered.webp"
+     "img": "/assets/historia/cat/plank_stack_tall_covered.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plank_stack",
      "name": "Plank Stack",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/plank_stack.webp"
+     "img": "/assets/historia/cat/plank_stack.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plank_stack_tall",
      "name": "Plank Stack",
      "sub": "Tall",
      "lore": "",
-     "img": "/assets/historia/cat/plank_stack_tall.webp"
+     "img": "/assets/historia/cat/plank_stack_tall.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_boards",
      "name": "Wooden Boards",
      "sub": "Two Wide",
      "lore": "",
-     "img": "/assets/historia/cat/wooden_boards.webp"
+     "img": "/assets/historia/cat/wooden_boards.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "rope_fence",
      "name": "Rope Fence",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/rope_fence.webp"
+     "img": "/assets/historia/cat/rope_fence.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "green_painted_railing",
      "name": "Green Painted Railing",
      "sub": "",
      "lore": "Can also be put at the top of a doorway.",
-     "img": "/assets/historia/cat/green_painted_railing.webp"
+     "img": "/assets/historia/cat/green_painted_railing.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "green_painted_doorframe_1x25_e_i",
      "name": "Green Painted Doorframe",
      "sub": "1x2.5",
      "lore": "",
-     "img": "/assets/historia/cat/green_painted_doorframe_1x25_e_i.webp"
+     "img": "/assets/historia/cat/green_painted_doorframe_1x25_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "green_painted_doorframe_2x25_e_i",
      "name": "Green Painted Doorframe",
      "sub": "2x2.5",
      "lore": "",
-     "img": "/assets/historia/cat/green_painted_doorframe_2x25_e_i.webp"
+     "img": "/assets/historia/cat/green_painted_doorframe_2x25_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "green_painted_doorframe_3x35_e_i",
      "name": "Green Painted Doorframe",
      "sub": "3x3.5",
      "lore": "",
-     "img": "/assets/historia/cat/green_painted_doorframe_3x35_e_i.webp"
+     "img": "/assets/historia/cat/green_painted_doorframe_3x35_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wagon_e_i",
      "name": "Wagon",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/wagon_e_i.webp"
+     "img": "/assets/historia/cat/wagon_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "trade_sign_e_i",
      "name": "Trade Sign",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/trade_sign_e_i.webp"
+     "img": "/assets/historia/cat/trade_sign_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sawdust",
      "name": "Sawdust",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/sawdust.webp"
+     "img": "/assets/historia/cat/sawdust.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -877,7 +1579,13 @@
      "name": "Purple Plaster",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/purple_plaster.webp"
+     "img": "/assets/historia/cat/purple_plaster.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -890,119 +1598,221 @@
      "name": "Pediment",
      "sub": "Marble",
      "lore": "",
-     "img": "/assets/historia/cat/marble_pediment_2.webp"
+     "img": "/assets/historia/cat/marble_pediment_2.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "marble_pediment_2_edge",
      "name": "Pediment",
      "sub": "Marble - Edge",
      "lore": "",
-     "img": "/assets/historia/cat/marble_pediment_2_edge.webp"
+     "img": "/assets/historia/cat/marble_pediment_2_edge.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "marble_pediment_2_peak",
      "name": "Pediment",
      "sub": "Marble - Peak",
      "lore": "",
-     "img": "/assets/historia/cat/marble_pediment_2_peak.webp"
+     "img": "/assets/historia/cat/marble_pediment_2_peak.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "marble_pediment_cornice",
      "name": "Pediment Cornice",
      "sub": "Marble",
      "lore": "",
-     "img": "/assets/historia/cat/marble_pediment_cornice.webp"
+     "img": "/assets/historia/cat/marble_pediment_cornice.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_2_pediment_2",
      "name": "Pediment",
      "sub": "Polychrome",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_2_pediment_2.webp"
+     "img": "/assets/historia/cat/polychrome_2_pediment_2.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_2_pediment_2_edge",
      "name": "Pediment",
      "sub": "Polychrome - Edge",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_2_pediment_2_edge.webp"
+     "img": "/assets/historia/cat/polychrome_2_pediment_2_edge.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_2_pediment_2_peak",
      "name": "Pediment",
      "sub": "Polychrome - Peak",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_2_pediment_2_peak.webp"
+     "img": "/assets/historia/cat/polychrome_2_pediment_2_peak.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_2_pediment_cornice",
      "name": "Pediment Cornice",
      "sub": "Polychrome",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_2_pediment_cornice.webp"
+     "img": "/assets/historia/cat/polychrome_2_pediment_cornice.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_3_pediment_2",
      "name": "Pediment",
      "sub": "Polychrome",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_3_pediment_2.webp"
+     "img": "/assets/historia/cat/polychrome_3_pediment_2.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_3_pediment_2_edge",
      "name": "Pediment",
      "sub": "Polychrome - Edge",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_3_pediment_2_edge.webp"
+     "img": "/assets/historia/cat/polychrome_3_pediment_2_edge.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_3_pediment_2_peak",
      "name": "Pediment",
      "sub": "Polychrome - Peak",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_3_pediment_2_peak.webp"
+     "img": "/assets/historia/cat/polychrome_3_pediment_2_peak.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_3_pediment_cornice",
      "name": "Pediment Cornice",
      "sub": "Polychrome",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_3_pediment_cornice.webp"
+     "img": "/assets/historia/cat/polychrome_3_pediment_cornice.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_pediment_2",
      "name": "Pediment",
      "sub": "Red and Marble",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_pediment_2.webp"
+     "img": "/assets/historia/cat/polychrome_pediment_2.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_pediment_2_edge",
      "name": "Pediment",
      "sub": "Red and Marble - Edge",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_pediment_2_edge.webp"
+     "img": "/assets/historia/cat/polychrome_pediment_2_edge.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_pediment_2_peak",
      "name": "Pediment",
      "sub": "Red and Marble - Peak",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_pediment_2_peak.webp"
+     "img": "/assets/historia/cat/polychrome_pediment_2_peak.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "polychrome_pediment_cornice",
      "name": "Pediment Cornice",
      "sub": "Red and Marble",
      "lore": "",
-     "img": "/assets/historia/cat/polychrome_pediment_cornice.webp"
+     "img": "/assets/historia/cat/polychrome_pediment_cornice.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "pediment_5",
      "name": "Pediment",
      "sub": "5-wide",
      "lore": "The triangular bit that went on top of the columns and entablature.",
-     "img": "/assets/historia/cat/pediment_5.webp"
+     "img": "/assets/historia/cat/pediment_5.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -1015,133 +1825,247 @@
      "name": "Apple",
      "sub": "",
      "lore": "The fruit that set in motion the destruction of Troy.",
-     "img": "/assets/historia/cat/apples.webp"
+     "img": "/assets/historia/cat/apples.webp",
+     "make": {
+      "from": "apple",
+      "via": [
+       "crafting table"
+      ]
+     }
     },
     {
      "id": "bread",
      "name": "Bread",
      "sub": "",
      "lore": "So precious to the Romans that the best bakers became celebrities.",
-     "img": "/assets/historia/cat/bread.webp"
+     "img": "/assets/historia/cat/bread.webp",
+     "make": {
+      "from": "bread",
+      "via": [
+       "crafting table"
+      ]
+     }
     },
     {
      "id": "bronze_jug",
      "name": "Jug",
      "sub": "Bronze",
      "lore": "For pouring the finest Falernian wine.",
-     "img": "/assets/historia/cat/bronze_jug.webp"
+     "img": "/assets/historia/cat/bronze_jug.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cooking_pan",
      "name": "Cooking Pan",
      "sub": "",
      "lore": "Can be placed on oven with a grill.",
-     "img": "/assets/historia/cat/cooking_pan.webp"
+     "img": "/assets/historia/cat/cooking_pan.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cooking_pot",
      "name": "Cooking Pot",
      "sub": "",
      "lore": "Can be placed on oven with a grill.",
-     "img": "/assets/historia/cat/cooking_pot.webp"
+     "img": "/assets/historia/cat/cooking_pot.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cutting_board_cheese",
      "name": "Cutting Board",
      "sub": "Cheese",
      "lore": "Served both fresh or aged.",
-     "img": "/assets/historia/cat/cutting_board_cheese.webp"
+     "img": "/assets/historia/cat/cutting_board_cheese.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "fish",
      "name": "Fish",
      "sub": "",
      "lore": "A more expensive meal option.",
-     "img": "/assets/historia/cat/fish.webp"
+     "img": "/assets/historia/cat/fish.webp",
+     "make": {
+      "from": "fish",
+      "via": [
+       "crafting table"
+      ]
+     }
     },
     {
      "id": "hanging_fish_e_i",
      "name": "Hanging Fish",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/hanging_fish_e_i.webp"
+     "img": "/assets/historia/cat/hanging_fish_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "goblets_and_jug",
      "name": "Jug and Goblets",
      "sub": "Gold",
      "lore": "Fit for a proper symposium.",
-     "img": "/assets/historia/cat/goblets_and_jug.webp"
+     "img": "/assets/historia/cat/goblets_and_jug.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "gold_bowl",
      "name": "Gold Bowl",
      "sub": "",
      "lore": "Used for decor and consumption to display Roman abundance.",
-     "img": "/assets/historia/cat/gold_bowl.webp"
+     "img": "/assets/historia/cat/gold_bowl.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "grill",
      "name": "Grill",
      "sub": "",
      "lore": "Can be placed on an oven.",
-     "img": "/assets/historia/cat/grill.webp"
+     "img": "/assets/historia/cat/grill.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hanging_garlic",
      "name": "Hanging Garlic",
      "sub": "",
      "lore": "Wards off evil spirits and gains the blessing of the good ones.",
-     "img": "/assets/historia/cat/hanging_garlic.webp"
+     "img": "/assets/historia/cat/hanging_garlic.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "herbs",
      "name": "Herbs",
      "sub": "",
      "lore": "For medicinal, culinary, and ritualistic purposes.",
-     "img": "/assets/historia/cat/herbs.webp"
+     "img": "/assets/historia/cat/herbs.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "offerings",
      "name": "Offerings",
      "sub": "",
      "lore": "Given to gain the favor of a divine entity.",
-     "img": "/assets/historia/cat/offerings.webp"
+     "img": "/assets/historia/cat/offerings.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plate_garlic",
      "name": "Plate of Garlic",
      "sub": "",
      "lore": "Prized by soldiers and athletes for performance-enhancing qualities.",
-     "img": "/assets/historia/cat/plate_garlic.webp"
+     "img": "/assets/historia/cat/plate_garlic.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "red_bar_counter",
      "name": "Bar Counter",
      "sub": "Red",
      "lore": "A restaurant counter with a large inlaid jar for storing food and drink.",
-     "img": "/assets/historia/cat/red_bar_counter.webp"
+     "img": "/assets/historia/cat/red_bar_counter.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "white_bar_counter",
      "name": "Bar Counter",
      "sub": "White",
      "lore": "A restaurant counter with a large inlaid jar for storing food and drink.",
-     "img": "/assets/historia/cat/white_bar_counter.webp"
+     "img": "/assets/historia/cat/white_bar_counter.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_bowl",
      "name": "Wooden Bowl",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/wooden_bowl.webp"
+     "img": "/assets/historia/cat/wooden_bowl.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wood_fired_oven_e_i",
      "name": "Wood Fired Oven",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/wood_fired_oven_e_i.webp"
+     "img": "/assets/historia/cat/wood_fired_oven_e_i.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -1154,98 +2078,182 @@
      "name": "Brazier",
      "sub": "Small - Round - Bronze",
      "lore": "Often used to keep rooms warm in the winter by burning charcoal.",
-     "img": "/assets/historia/cat/bronze_brazier_round.webp"
+     "img": "/assets/historia/cat/bronze_brazier_round.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "bronze_brazier_square",
      "name": "Brazier",
      "sub": "Small - Rectangular - Bronze",
      "lore": "Often used to keep rooms warm in the winter by burning charcoal.",
-     "img": "/assets/historia/cat/bronze_brazier_square.webp"
+     "img": "/assets/historia/cat/bronze_brazier_square.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "bronze_lantern",
      "name": "Lantern",
      "sub": "Bronze",
      "lore": "Designed for the outdoors with its transparent screen of horn.",
-     "img": "/assets/historia/cat/bronze_lantern.webp"
+     "img": "/assets/historia/cat/bronze_lantern.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "bronze_oil_lamp",
      "name": "Oil Lamp",
      "sub": "Bronze",
      "lore": "Runs on a single wick and a bit of olive oil.",
-     "img": "/assets/historia/cat/bronze_oil_lamp.webp"
+     "img": "/assets/historia/cat/bronze_oil_lamp.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "bronze_oil_lamp_stand",
      "name": "Oil Lamp",
      "sub": "Standing Post - Bronze",
      "lore": "A convenient stand to rest an oil lamp.",
-     "img": "/assets/historia/cat/bronze_oil_lamp_stand.webp"
+     "img": "/assets/historia/cat/bronze_oil_lamp_stand.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hanging_three_wick_oil_lamp",
      "name": "Oil Lamp",
      "sub": "Hanging - Three-wicked - Aged Bronze",
      "lore": "Triple the light.",
-     "img": "/assets/historia/cat/hanging_three_wick_oil_lamp.webp"
+     "img": "/assets/historia/cat/hanging_three_wick_oil_lamp.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "pedestal_brazier",
      "name": "Brazier",
      "sub": "Pedestal - Bronze",
      "lore": "A more permanent lighting fixture.",
-     "img": "/assets/historia/cat/pedestal_brazier.webp"
+     "img": "/assets/historia/cat/pedestal_brazier.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "small_brazier",
      "name": "Brazier",
      "sub": "Small",
      "lore": "For added warmth alongside proper light.",
-     "img": "/assets/historia/cat/small_brazier.webp"
+     "img": "/assets/historia/cat/small_brazier.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "standing_post_brazier",
      "name": "Brazier",
      "sub": "Standing Post - Aged Bronze",
      "lore": "For added warmth alongside proper light.",
-     "img": "/assets/historia/cat/standing_post_brazier.webp"
+     "img": "/assets/historia/cat/standing_post_brazier.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "terracotta_oil_lamp",
      "name": "Oil Lamps",
      "sub": "Terracotta",
      "lore": "Common and safer form of lighting used by rich and poor.",
-     "img": "/assets/historia/cat/terracotta_oil_lamp.webp"
+     "img": "/assets/historia/cat/terracotta_oil_lamp.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "terracotta_oil_lamp_1",
      "name": "Oil Lamp",
      "sub": "Terracotta - Small",
      "lore": "Common and safer form of lighting used by rich and poor.",
-     "img": "/assets/historia/cat/terracotta_oil_lamp_1.webp"
+     "img": "/assets/historia/cat/terracotta_oil_lamp_1.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "terracotta_oil_lamp_2",
      "name": "Oil Lamp",
      "sub": "Terracotta - Two",
      "lore": "Common and safer form of lighting used by rich and poor.",
-     "img": "/assets/historia/cat/terracotta_oil_lamp_2.webp"
+     "img": "/assets/historia/cat/terracotta_oil_lamp_2.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "terracotta_oil_lamp_3",
      "name": "Oil Lamp",
      "sub": "Terracotta - Three",
      "lore": "Common and safer form of lighting used by rich and poor.",
-     "img": "/assets/historia/cat/terracotta_oil_lamp_3.webp"
+     "img": "/assets/historia/cat/terracotta_oil_lamp_3.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wall_mounted_brazier",
      "name": "Brazier",
      "sub": "Wall Mounted",
      "lore": "Saves floor space.",
-     "img": "/assets/historia/cat/wall_mounted_brazier.webp"
+     "img": "/assets/historia/cat/wall_mounted_brazier.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -1259,7 +2267,13 @@
      "sub": "Blue Stripe",
      "lore": "Good for creating larger patterns or decorating entablatures.",
      "img": "/assets/historia/cat/1x1_blue_stripe.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bronze_plate",
@@ -1267,7 +2281,13 @@
      "sub": "Bronze Plate",
      "lore": "A decorative plate for hanging on the wall.",
      "img": "/assets/historia/cat/1x1_bronze_plate.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bronze_plate_large",
@@ -1275,7 +2295,13 @@
      "sub": "Large Bronze Plate",
      "lore": "A decorative plate for hanging on the wall.",
      "img": "/assets/historia/cat/1x1_bronze_plate_large.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_empty",
@@ -1283,7 +2309,13 @@
      "sub": "Empty Trim",
      "lore": "Appropriate decoration for tavern walls.",
      "img": "/assets/historia/cat/1x1_bust_trim_empty.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_fowl",
@@ -1291,7 +2323,13 @@
      "sub": "Fowl",
      "lore": "Appropriate decoration for tavern walls.",
      "img": "/assets/historia/cat/1x1_bust_trim_fowl.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_grapes",
@@ -1299,7 +2337,13 @@
      "sub": "Grapes",
      "lore": "Appropriate decoration for tavern walls.",
      "img": "/assets/historia/cat/1x1_bust_trim_grapes.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_leaf",
@@ -1307,7 +2351,13 @@
      "sub": "Leaf",
      "lore": "Appropriate decoration for tavern walls.",
      "img": "/assets/historia/cat/1x1_bust_trim_leaf.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_man_1",
@@ -1315,7 +2365,13 @@
      "sub": "Face - Man",
      "lore": "A portrait an ancestor painted for remembrance.",
      "img": "/assets/historia/cat/1x1_bust_trim_man_1.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_man_2",
@@ -1323,7 +2379,13 @@
      "sub": "Face - Man",
      "lore": "A portrait an ancestor painted for remembrance.",
      "img": "/assets/historia/cat/1x1_bust_trim_man_2.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_woman_1",
@@ -1331,7 +2393,13 @@
      "sub": "Face - Woman",
      "lore": "A portrait an ancestor painted for remembrance.",
      "img": "/assets/historia/cat/1x1_bust_trim_woman_1.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_bust_trim_woman_2",
@@ -1339,35 +2407,65 @@
      "sub": "Face - Woman",
      "lore": "A portrait an ancestor painted for remembrance.",
      "img": "/assets/historia/cat/1x1_bust_trim_woman_2.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_cupid",
      "name": "Painting",
      "sub": "Cupid",
      "lore": "Son of Venus",
-     "img": "/assets/historia/cat/1x1_cupid.webp"
+     "img": "/assets/historia/cat/1x1_cupid.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_female_mask",
      "name": "Painting",
      "sub": "Female Mask",
      "lore": "For anyone to play Helen or Cassandra",
-     "img": "/assets/historia/cat/1x1_female_mask.webp"
+     "img": "/assets/historia/cat/1x1_female_mask.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_graffiti",
      "name": "Painting",
      "sub": "Graffiti",
      "lore": "Random musings, ads, and arguments",
-     "img": "/assets/historia/cat/1x1_graffiti.webp"
+     "img": "/assets/historia/cat/1x1_graffiti.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_gray_trim",
      "name": "Painting",
      "sub": "Gray Trim",
      "lore": "",
-     "img": "/assets/historia/cat/1x1_gray_trim.webp"
+     "img": "/assets/historia/cat/1x1_gray_trim.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_green_stripe",
@@ -1375,7 +2473,13 @@
      "sub": "Green Stripe",
      "lore": "Good for creating larger patterns or decorating entablatures.",
      "img": "/assets/historia/cat/1x1_green_stripe.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_k_trim_1",
@@ -1383,7 +2487,13 @@
      "sub": "K Trim",
      "lore": "A design often used to frame entryways.",
      "img": "/assets/historia/cat/1x1_k_trim_1.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_k_trim_2",
@@ -1391,21 +2501,39 @@
      "sub": "K Trim",
      "lore": "A design often used to frame entryways.",
      "img": "/assets/historia/cat/1x1_k_trim_2.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_magistra",
      "name": "Painting",
      "sub": "Magistra",
      "lore": "A female scholar, like Hypatia",
-     "img": "/assets/historia/cat/1x1_magistra.webp"
+     "img": "/assets/historia/cat/1x1_magistra.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_male_mask",
      "name": "Painting",
      "sub": "Male Mask",
      "lore": "Who will I be today, Menelaus or Agamemnon?",
-     "img": "/assets/historia/cat/1x1_male_mask.webp"
+     "img": "/assets/historia/cat/1x1_male_mask.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_redstripe_bottom",
@@ -1413,7 +2541,13 @@
      "sub": "Red Stripe - Bottom",
      "lore": "Good for creating larger patterns or decorating entablatures.",
      "img": "/assets/historia/cat/1x1_redstripe_bottom.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_redstripe_top",
@@ -1421,14 +2555,26 @@
      "sub": "Red Stripe - Top",
      "lore": "Good for creating larger patterns or decorating entablatures.",
      "img": "/assets/historia/cat/1x1_redstripe_top.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_red_trim",
      "name": "Painting",
      "sub": "Red Trim",
      "lore": "",
-     "img": "/assets/historia/cat/1x1_red_trim.webp"
+     "img": "/assets/historia/cat/1x1_red_trim.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_twin_birds_motif_red",
@@ -1436,7 +2582,13 @@
      "sub": "Double-headed Eagle - Red",
      "lore": "Great for decorating friezes.",
      "img": "/assets/historia/cat/1x1_twin_birds_motif_red.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_twin_birds_motif_white",
@@ -1444,7 +2596,13 @@
      "sub": "Double-headed Eagle - White",
      "lore": "Great for decorating friezes.",
      "img": "/assets/historia/cat/1x1_twin_birds_motif_white.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_twin_birds_motif_yellow",
@@ -1452,14 +2610,26 @@
      "sub": "Double-headed Eagle - Yellow",
      "lore": "Great for decorating friezes.",
      "img": "/assets/historia/cat/1x1_twin_birds_motif_yellow.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x1_wheel",
      "name": "Painting",
      "sub": "Wheel",
      "lore": "",
-     "img": "/assets/historia/cat/1x1_wheel.webp"
+     "img": "/assets/historia/cat/1x1_wheel.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_amphora_sign",
@@ -1467,14 +2637,26 @@
      "sub": "Amphora",
      "lore": "A decorative shopfront painting, perhaps an olive oil vendor.",
      "img": "/assets/historia/cat/1x2_amphora_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_apse_niche",
      "name": "Painting",
      "sub": "Apse Niche",
      "lore": "",
-     "img": "/assets/historia/cat/1x2_apse_niche.webp"
+     "img": "/assets/historia/cat/1x2_apse_niche.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_baker_sign",
@@ -1482,7 +2664,13 @@
      "sub": "Baker",
      "lore": "A bakery's shopfront decoration.",
      "img": "/assets/historia/cat/1x2_baker_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_blacksmith_sign",
@@ -1490,7 +2678,13 @@
      "sub": "Blacksmith",
      "lore": "A smithy's shopfront decoration.",
      "img": "/assets/historia/cat/1x2_blacksmith_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_cup_sign",
@@ -1498,7 +2692,13 @@
      "sub": "Cup",
      "lore": "A tavern's shopfront decoration.",
      "img": "/assets/historia/cat/1x2_cup_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_grape_sign",
@@ -1506,7 +2706,13 @@
      "sub": "Grapes",
      "lore": "A vinter's shopfront decoration.",
      "img": "/assets/historia/cat/1x2_grape_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_merchant_sign",
@@ -1514,21 +2720,39 @@
      "sub": "Merchant",
      "lore": "A merchant's shopfront decoration.",
      "img": "/assets/historia/cat/1x2_merchant_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_noblewoman",
      "name": "Painting",
      "sub": "Noblewoman",
      "lore": "",
-     "img": "/assets/historia/cat/1x2_noblewoman.webp"
+     "img": "/assets/historia/cat/1x2_noblewoman.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_red_diamond_pattern",
      "name": "Painting",
      "sub": "Red Diamond Pattern",
      "lore": "",
-     "img": "/assets/historia/cat/1x2_red_diamond_pattern.webp"
+     "img": "/assets/historia/cat/1x2_red_diamond_pattern.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_scale_sign",
@@ -1536,7 +2760,13 @@
      "sub": "Scale",
      "lore": "A shopfront decoration.",
      "img": "/assets/historia/cat/1x2_scale_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_tholos_painting_1",
@@ -1544,7 +2774,13 @@
      "sub": "Tholos",
      "lore": "Painting of a circular temple.",
      "img": "/assets/historia/cat/1x2_tholos_painting_1.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_tholos_painting_2",
@@ -1552,7 +2788,13 @@
      "sub": "Tholos",
      "lore": "Painting of a circular temple.",
      "img": "/assets/historia/cat/1x2_tholos_painting_2.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_urn_sign",
@@ -1560,7 +2802,13 @@
      "sub": "Scale",
      "lore": "A potter's shopfront painting.",
      "img": "/assets/historia/cat/1x2_urn_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_wheat_sign",
@@ -1568,7 +2816,13 @@
      "sub": "Wheat",
      "lore": "A bakery's shopfront decoration.",
      "img": "/assets/historia/cat/1x2_wheat_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_white_temple_sign",
@@ -1576,7 +2830,13 @@
      "sub": "White Temple",
      "lore": "Painting of a temple and its guardian snake.",
      "img": "/assets/historia/cat/1x2_white_temple_sign.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x2_woman_painting",
@@ -1584,7 +2844,13 @@
      "sub": "Woman",
      "lore": "Painting of a household matron.",
      "img": "/assets/historia/cat/1x2_woman_painting.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x3_square_pattern",
@@ -1592,7 +2858,13 @@
      "sub": "Square Pattern",
      "lore": "For creating large patterns on walls.",
      "img": "/assets/historia/cat/1x3_square_pattern.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x3_vertical_sun",
@@ -1600,7 +2872,13 @@
      "sub": "Circular Pattern 1x3",
      "lore": "For creating larger patterns on walls.",
      "img": "/assets/historia/cat/1x3_vertical_sun.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "1x5_painting_figures",
@@ -1608,14 +2886,26 @@
      "sub": "Figures",
      "lore": "A procession of women paying homage to the guardian spirit below.",
      "img": "/assets/historia/cat/1x5_painting_figures.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_crafts_tools",
      "name": "Painting",
      "sub": "Craftsman's Tools",
      "lore": "",
-     "img": "/assets/historia/cat/2x1_crafts_tools.webp"
+     "img": "/assets/historia/cat/2x1_crafts_tools.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_diamond",
@@ -1623,14 +2913,26 @@
      "sub": "Diamond Pattern",
      "lore": "",
      "img": "/assets/historia/cat/2x1_diamond.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_graffiti",
      "name": "Painting",
      "sub": "Graffiti",
      "lore": "Even love poems make their way onto the street.",
-     "img": "/assets/historia/cat/2x1_graffiti.webp"
+     "img": "/assets/historia/cat/2x1_graffiti.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_gryphon_red",
@@ -1638,7 +2940,13 @@
      "sub": "Red Gryphon",
      "lore": "Great for decorating friezes.",
      "img": "/assets/historia/cat/2x1_gryphon_red.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_gryphon_white",
@@ -1646,7 +2954,13 @@
      "sub": "White Gryphon",
      "lore": "Great for decorating friezes.",
      "img": "/assets/historia/cat/2x1_gryphon_white.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_gryphon_yellow",
@@ -1654,84 +2968,156 @@
      "sub": "Yellow Gryphon",
      "lore": "Great for decorating friezes.",
      "img": "/assets/historia/cat/2x1_gryphon_yellow.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_herbs",
      "name": "Painting",
      "sub": "Herbs",
      "lore": "",
-     "img": "/assets/historia/cat/2x1_herbs.webp"
+     "img": "/assets/historia/cat/2x1_herbs.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_masonry_trim",
      "name": "Painting",
      "sub": "Masonry Trim",
      "lore": "",
-     "img": "/assets/historia/cat/2x1_masonry_trim.webp"
+     "img": "/assets/historia/cat/2x1_masonry_trim.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x1_pots",
      "name": "Painting",
      "sub": "Kitchen Pots",
      "lore": "",
-     "img": "/assets/historia/cat/2x1_pots.webp"
+     "img": "/assets/historia/cat/2x1_pots.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_apollo",
      "name": "Painting",
      "sub": "Apollo",
      "lore": "A gathering of deities",
-     "img": "/assets/historia/cat/2x2_apollo.webp"
+     "img": "/assets/historia/cat/2x2_apollo.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_boscoreale_temple",
      "name": "Painting",
      "sub": "Temple - Boscoreale",
      "lore": "A famous scene from Villa Boscoreale",
-     "img": "/assets/historia/cat/2x2_boscoreale_temple.webp"
+     "img": "/assets/historia/cat/2x2_boscoreale_temple.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_circe",
      "name": "Painting",
      "sub": "Circe",
      "lore": "Renowned for turning Odysseus' men into pigs",
-     "img": "/assets/historia/cat/2x2_circe.webp"
+     "img": "/assets/historia/cat/2x2_circe.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_couple",
      "name": "Painting",
      "sub": "Couple",
      "lore": "Pompeiian husband and wife",
-     "img": "/assets/historia/cat/2x2_couple.webp"
+     "img": "/assets/historia/cat/2x2_couple.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_gladiator_graffiti",
      "name": "Painting",
      "sub": "Gladiator Graffiti",
      "lore": "A rough sketch of the arena",
-     "img": "/assets/historia/cat/2x2_gladiator_graffiti.webp"
+     "img": "/assets/historia/cat/2x2_gladiator_graffiti.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_graffiti",
      "name": "Painting",
      "sub": "Graffiti",
      "lore": "The bakers guild nominates Gaius for Duumvir",
-     "img": "/assets/historia/cat/2x2_graffiti.webp"
+     "img": "/assets/historia/cat/2x2_graffiti.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_tablinum",
      "name": "Painting",
      "sub": "Tablinum",
      "lore": "Men gathered in an office",
-     "img": "/assets/historia/cat/2x2_tablinum.webp"
+     "img": "/assets/historia/cat/2x2_tablinum.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x2_wheel",
      "name": "Painting",
      "sub": "Wheel",
      "lore": "Men gathered in an office",
-     "img": "/assets/historia/cat/2x2_wheel.webp"
+     "img": "/assets/historia/cat/2x2_wheel.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x3_painting_figures",
@@ -1739,7 +3125,13 @@
      "sub": "Figures",
      "lore": "A woman makes sacrifices to the gods.",
      "img": "/assets/historia/cat/2x3_painting_figures.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x3_shopfront_painting_1",
@@ -1747,7 +3139,13 @@
      "sub": "Shopfront Design",
      "lore": "A streetside painting of a framed mythological scene.",
      "img": "/assets/historia/cat/2x3_shopfront_painting_1.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x3_shopfront_painting_2",
@@ -1755,7 +3153,13 @@
      "sub": "Shopfront Design",
      "lore": "A streetside painting of a temple facade.",
      "img": "/assets/historia/cat/2x3_shopfront_painting_2.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x3_shopfront_painting_3",
@@ -1763,7 +3167,13 @@
      "sub": "Shopfront Design",
      "lore": "A streetside painting of a framed mythological figure.",
      "img": "/assets/historia/cat/2x3_shopfront_painting_3.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "2x5_painting_figures",
@@ -1771,7 +3181,13 @@
      "sub": "Figures",
      "lore": "A procession of female figures.",
      "img": "/assets/historia/cat/2x5_painting_figures.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x2_diamond",
@@ -1779,14 +3195,26 @@
      "sub": "Diamond Pattern",
      "lore": "",
      "img": "/assets/historia/cat/3x2_diamond.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_blue_square_pattern",
      "name": "Painting",
      "sub": "Blue Square Pattern",
      "lore": "",
-     "img": "/assets/historia/cat/3x3_blue_square_pattern.webp"
+     "img": "/assets/historia/cat/3x3_blue_square_pattern.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_circle",
@@ -1794,14 +3222,26 @@
      "sub": "Diamond Pattern",
      "lore": "",
      "img": "/assets/historia/cat/3x3_circle.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_cornicen",
      "name": "Painting",
      "sub": "Cornicen",
      "lore": "Trumpeteer to inaugurate the games",
-     "img": "/assets/historia/cat/3x3_cornicen.webp"
+     "img": "/assets/historia/cat/3x3_cornicen.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_diamond",
@@ -1809,7 +3249,13 @@
      "sub": "Diamond Pattern",
      "lore": "",
      "img": "/assets/historia/cat/3x3_diamond.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_geometric_mix",
@@ -1817,14 +3263,26 @@
      "sub": "Diamond Pattern",
      "lore": "",
      "img": "/assets/historia/cat/3x3_geometric_mix.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_gladiators",
      "name": "Painting",
      "sub": "Gladiators",
      "lore": "Two Samnites fighting",
-     "img": "/assets/historia/cat/3x3_gladiators.webp"
+     "img": "/assets/historia/cat/3x3_gladiators.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_gorgoneion",
@@ -1832,7 +3290,13 @@
      "sub": "Gorgoneion",
      "lore": "A gorgon's head painted to ward off wickedness.",
      "img": "/assets/historia/cat/3x3_gorgoneion.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_painting_caupona",
@@ -1840,35 +3304,65 @@
      "sub": "Caupona",
      "lore": "Street sign for a tavern.",
      "img": "/assets/historia/cat/3x3_painting_caupona.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_red_fourth_style_frame",
      "name": "Painting",
      "sub": "Red Fourth Style Frame",
      "lore": "",
-     "img": "/assets/historia/cat/3x3_red_fourth_style_frame.webp"
+     "img": "/assets/historia/cat/3x3_red_fourth_style_frame.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_retiarius",
      "name": "Painting",
      "sub": "Retiarius Gladiator",
      "lore": "",
-     "img": "/assets/historia/cat/3x3_retiarius.webp"
+     "img": "/assets/historia/cat/3x3_retiarius.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_sacrifice",
      "name": "Painting",
      "sub": "Sacrificial Altar",
      "lore": "A sacrifice made to the local spirits",
-     "img": "/assets/historia/cat/3x3_sacrifice.webp"
+     "img": "/assets/historia/cat/3x3_sacrifice.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_snake",
      "name": "Painting",
      "sub": "Genii Loci - Snakes",
      "lore": "The protective deity of a place, even as small as a house or streetside wall.",
-     "img": "/assets/historia/cat/3x3_snake.webp"
+     "img": "/assets/historia/cat/3x3_snake.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_square",
@@ -1876,70 +3370,130 @@
      "sub": "Square Pattern",
      "lore": "",
      "img": "/assets/historia/cat/3x3_square.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_victory",
      "name": "Painting",
      "sub": "Nike",
      "lore": "An homage to Victory",
-     "img": "/assets/historia/cat/3x3_victory.webp"
+     "img": "/assets/historia/cat/3x3_victory.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x3_white_square_pattern",
      "name": "Painting",
      "sub": "White Square Pattern",
      "lore": "",
-     "img": "/assets/historia/cat/3x3_white_square_pattern.webp"
+     "img": "/assets/historia/cat/3x3_white_square_pattern.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x4_framed_figure",
      "name": "Painting",
      "sub": "Framed Figure",
      "lore": "",
-     "img": "/assets/historia/cat/3x4_framed_figure.webp"
+     "img": "/assets/historia/cat/3x4_framed_figure.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "3x4_landscape",
      "name": "Painting",
      "sub": "Landscape",
      "lore": "A mythological terrain",
-     "img": "/assets/historia/cat/3x4_landscape.webp"
+     "img": "/assets/historia/cat/3x4_landscape.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x2_fourth_style_panel",
      "name": "Painting",
      "sub": "Fourth Style Panel",
      "lore": "",
-     "img": "/assets/historia/cat/4x2_fourth_style_panel.webp"
+     "img": "/assets/historia/cat/4x2_fourth_style_panel.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x2_gold_patterned_panel",
      "name": "Painting",
      "sub": "Gold Patterned Panel",
      "lore": "",
-     "img": "/assets/historia/cat/4x2_gold_patterned_panel.webp"
+     "img": "/assets/historia/cat/4x2_gold_patterned_panel.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x2_graffiti",
      "name": "Painting",
      "sub": "Graffiti",
      "lore": "",
-     "img": "/assets/historia/cat/4x2_graffiti.webp"
+     "img": "/assets/historia/cat/4x2_graffiti.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x2_third_style_panel",
      "name": "Painting",
      "sub": "Third Style Panel",
      "lore": "",
-     "img": "/assets/historia/cat/4x2_third_style_panel.webp"
+     "img": "/assets/historia/cat/4x2_third_style_panel.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x2_white_and_gold_panel",
      "name": "Painting",
      "sub": "White and Gold Panel",
      "lore": "",
-     "img": "/assets/historia/cat/4x2_white_and_gold_panel.webp"
+     "img": "/assets/historia/cat/4x2_white_and_gold_panel.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x3_grapepainting",
@@ -1947,56 +3501,104 @@
      "sub": "Grapes",
      "lore": "A decoration for larger walls symbolizing Roman abundance.",
      "img": "/assets/historia/cat/4x3_grapepainting.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x3_laestrygonians",
      "name": "Painting",
      "sub": "Laestrygonians",
      "lore": "Odysseus' men trapped in a harbor assaulted  by giants.",
-     "img": "/assets/historia/cat/4x3_laestrygonians.webp"
+     "img": "/assets/historia/cat/4x3_laestrygonians.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x3_livias_garden",
      "name": "Painting",
      "sub": "Livia's Garden",
      "lore": "A garden scene from the Villa of Livia.",
-     "img": "/assets/historia/cat/4x3_livias_garden.webp"
+     "img": "/assets/historia/cat/4x3_livias_garden.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x4_fourth_style_scene",
      "name": "Painting",
      "sub": "Fourth Style Scene",
      "lore": "",
-     "img": "/assets/historia/cat/4x4_fourth_style_scene.webp"
+     "img": "/assets/historia/cat/4x4_fourth_style_scene.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x4_gold_fourth_style",
      "name": "Painting",
      "sub": "Golden Fourth Style Frame",
      "lore": "",
-     "img": "/assets/historia/cat/4x4_gold_fourth_style.webp"
+     "img": "/assets/historia/cat/4x4_gold_fourth_style.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x4_hunt_fresco",
      "name": "Painting",
      "sub": "Hunting Fresco",
      "lore": "",
-     "img": "/assets/historia/cat/4x4_hunt_fresco.webp"
+     "img": "/assets/historia/cat/4x4_hunt_fresco.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x4_momento_mori",
      "name": "Painting",
      "sub": "Memento Mori",
      "lore": "",
-     "img": "/assets/historia/cat/4x4_momento_mori.webp"
+     "img": "/assets/historia/cat/4x4_momento_mori.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x4_second_style_scene",
      "name": "Painting",
      "sub": "Second Style Scene",
      "lore": "",
-     "img": "/assets/historia/cat/4x4_second_style_scene.webp"
+     "img": "/assets/historia/cat/4x4_second_style_scene.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "4x4_square",
@@ -2004,14 +3606,26 @@
      "sub": "Square",
      "lore": "",
      "img": "/assets/historia/cat/4x4_square.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "5x3_snake",
      "name": "Painting",
      "sub": "Genii Loci - Snakes",
      "lore": "The protective deity of a place, even as small as a house or streetside wall.",
-     "img": "/assets/historia/cat/5x3_snake.webp"
+     "img": "/assets/historia/cat/5x3_snake.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "6x2_green_geometric_painting",
@@ -2019,7 +3633,13 @@
      "sub": "Green Geometric Painting",
      "lore": "",
      "img": "/assets/historia/cat/6x2_green_geometric_painting.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "7x2_genii",
@@ -2027,7 +3647,13 @@
      "sub": "Genii Loci - Snakes",
      "lore": "The protective deities of a place. Snakes were held sacred in Greco-Roman culture.",
      "img": "/assets/historia/cat/7x2_genii.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "7x3_painting_figures",
@@ -2035,21 +3661,41 @@
      "sub": "Figures",
      "lore": "Flanked by two Lares, priests make an offering to local guardian spirits.",
      "img": "/assets/historia/cat/7x3_painting_figures.webp",
-     "note": "Block & entity"
+     "note": "Block & entity",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "snake_3x3_e_i",
      "name": "Painting",
      "sub": "Snake - 3x3",
      "lore": "",
-     "img": "/assets/historia/cat/snake_3x3_e_i.webp"
+     "img": "/assets/historia/cat/snake_3x3_e_i.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter",
+       "crafting table"
+      ]
+     }
     },
     {
      "id": "snake_5x3_e_i",
      "name": "Painting",
      "sub": "Snake - 5x3",
      "lore": "",
-     "img": "/assets/historia/cat/snake_5x3_e_i.webp"
+     "img": "/assets/historia/cat/snake_5x3_e_i.webp",
+     "make": {
+      "from": "painting",
+      "via": [
+       "stonecutter",
+       "crafting table"
+      ]
+     }
     }
    ]
   },
@@ -2062,35 +3708,65 @@
      "name": "Curule Chair",
      "sub": "",
      "lore": "A seat reserved for those holding authority.",
-     "img": "/assets/historia/cat/curule_chair.webp"
+     "img": "/assets/historia/cat/curule_chair.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "poor_folding_chair",
      "name": "Folding Chair",
      "sub": "Poor",
      "lore": "",
-     "img": "/assets/historia/cat/poor_folding_chair.webp"
+     "img": "/assets/historia/cat/poor_folding_chair.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "stool_wicker",
      "name": "Stool",
      "sub": "Wicker",
      "lore": "",
-     "img": "/assets/historia/cat/stool_wicker.webp"
+     "img": "/assets/historia/cat/stool_wicker.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "stool_wooden",
      "name": "Stool",
      "sub": "Wood",
      "lore": "",
-     "img": "/assets/historia/cat/stool_wooden.webp"
+     "img": "/assets/historia/cat/stool_wooden.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "couch_e_i",
      "name": "Couch",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/couch_e_i.webp"
+     "img": "/assets/historia/cat/couch_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -2103,203 +3779,377 @@
      "name": "Amphora",
      "sub": "Tall - Terracotta",
      "lore": "An unpainted, large neck amphora, well suited for transport.",
-     "img": "/assets/historia/cat/amphora.webp"
+     "img": "/assets/historia/cat/amphora.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "amphora_2",
      "name": "Amphora",
      "sub": "Thick - Terracotta",
      "lore": "An unpainted \"belly\" amphorae, used for keeping wine cool.",
-     "img": "/assets/historia/cat/amphora_2.webp"
+     "img": "/assets/historia/cat/amphora_2.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "amphora_large",
      "name": "Amphora",
      "sub": "Large - Brown Terracotta",
      "lore": "A large \"belly\" amphorae with basic geometric patterns.",
-     "img": "/assets/historia/cat/amphora_large.webp"
+     "img": "/assets/historia/cat/amphora_large.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "amphora_red",
      "name": "Amphora",
      "sub": "Red - Terracotta",
      "lore": "An unpainted \"lekythos\", for storing oils, sometimes ceremonial.",
-     "img": "/assets/historia/cat/amphora_red.webp"
+     "img": "/assets/historia/cat/amphora_red.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "amphora_small_thin",
      "name": "Amphora",
      "sub": "Red - Terracotta",
      "lore": "A black glazed \"lekythos\", for storing oils, sometimes ceremonial.",
-     "img": "/assets/historia/cat/amphora_small_thin.webp"
+     "img": "/assets/historia/cat/amphora_small_thin.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "clay_amphora_small",
      "name": "Amphora",
      "sub": "Thin - Terracotta",
      "lore": "An unpainted \"loutrophoros\", often reserved for rituals.",
-     "img": "/assets/historia/cat/clay_amphora_small.webp"
+     "img": "/assets/historia/cat/clay_amphora_small.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "leaning_amphora",
      "name": "Leaning Amphora",
      "sub": "",
      "lore": "Typical transport containers, used for large commercial endeavors.",
-     "img": "/assets/historia/cat/leaning_amphora.webp"
+     "img": "/assets/historia/cat/leaning_amphora.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "plate_and_jug",
      "name": "Plate and Jug",
      "sub": "",
      "lore": "A generous funerary offering or a simple feature of the dinner table.",
-     "img": "/assets/historia/cat/plate_and_jug.webp"
+     "img": "/assets/historia/cat/plate_and_jug.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "pot_terracotta",
      "name": "Pot",
      "sub": "Terracotta",
      "lore": "Stores and preserves goods in bulk.",
-     "img": "/assets/historia/cat/pot_terracotta.webp"
+     "img": "/assets/historia/cat/pot_terracotta.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "red_figure_amphora",
      "name": "Amphora",
      "sub": "Red - Terracotta",
      "lore": "A very large \"lekythos\" glazed and decorated in red-figure style.",
-     "img": "/assets/historia/cat/red_figure_amphora.webp"
+     "img": "/assets/historia/cat/red_figure_amphora.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "vase_terracotta",
      "name": "Vase",
      "sub": "Terracotta",
      "lore": "The potter's simplest product for storage purposes.",
-     "img": "/assets/historia/cat/vase_terracotta.webp"
+     "img": "/assets/historia/cat/vase_terracotta.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "chamber_pot",
      "name": "Chamber Pot",
      "sub": "Round - Terracotta",
      "lore": "Not everyone had quick access to a bathroom in the ancient world.",
-     "img": "/assets/historia/cat/chamber_pot.webp"
+     "img": "/assets/historia/cat/chamber_pot.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "burial_urn_1",
      "name": "Burial Urn",
      "sub": "",
      "lore": "The final resting place for the ashes of the dead, often placed outside city walls.",
-     "img": "/assets/historia/cat/burial_urn_1.webp"
+     "img": "/assets/historia/cat/burial_urn_1.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "burial_urn_2",
      "name": "Burial Urn",
      "sub": "",
      "lore": "A more lavish container for an aristocrat's ashes.",
-     "img": "/assets/historia/cat/burial_urn_2.webp"
+     "img": "/assets/historia/cat/burial_urn_2.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "small_urns",
      "name": "Small Urns",
      "sub": "",
      "lore": "Sometimes we need containers for our containers.",
-     "img": "/assets/historia/cat/small_urns.webp"
+     "img": "/assets/historia/cat/small_urns.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "basket",
      "name": "Basket",
      "sub": "Wicker",
      "lore": "For storing tabletop fruits and snacks.",
-     "img": "/assets/historia/cat/basket.webp"
+     "img": "/assets/historia/cat/basket.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "basket_large",
      "name": "Basket",
      "sub": "Wicker - Large",
      "lore": "Best used for a picnic in a grotto.",
-     "img": "/assets/historia/cat/basket_large.webp"
+     "img": "/assets/historia/cat/basket_large.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "basket_round",
      "name": "Basket",
      "sub": "Round",
      "lore": "For storing tabletop fruits and snacks.",
-     "img": "/assets/historia/cat/basket_round.webp"
+     "img": "/assets/historia/cat/basket_round.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "basket_small",
      "name": "Basket",
      "sub": "Wicker - Small",
      "lore": "For storing tabletop fruits and snacks.",
-     "img": "/assets/historia/cat/basket_small.webp"
+     "img": "/assets/historia/cat/basket_small.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "basket_tall",
      "name": "Basket",
      "sub": "Wicker - Small",
      "lore": "For carrying around larger things, like firewood.",
-     "img": "/assets/historia/cat/basket_tall.webp"
+     "img": "/assets/historia/cat/basket_tall.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "bucket",
      "name": "Bucket",
      "sub": "Wooden",
      "lore": "The most important tool of the Vigiles.",
-     "img": "/assets/historia/cat/bucket.webp"
+     "img": "/assets/historia/cat/bucket.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cage",
      "name": "Cage",
      "sub": "Wooden",
      "lore": "For both rowdy farm animals and creatures from beyond imperial confines.",
-     "img": "/assets/historia/cat/cage.webp"
+     "img": "/assets/historia/cat/cage.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "pot",
      "name": "Pot",
      "sub": "",
      "lore": "Good for stews.",
-     "img": "/assets/historia/cat/pot.webp"
+     "img": "/assets/historia/cat/pot.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "pot_1",
      "name": "Pot",
      "sub": "",
      "lore": "Standard cookware.",
-     "img": "/assets/historia/cat/pot_1.webp"
+     "img": "/assets/historia/cat/pot_1.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sack_large",
      "name": "Sack",
      "sub": "Large",
      "lore": "Fine grain from Africa, Pontus, and Sicily makes its way to Rome in sacks like this.",
-     "img": "/assets/historia/cat/sack_large.webp"
+     "img": "/assets/historia/cat/sack_large.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sack_pile",
      "name": "Sacks",
      "sub": "Empty - Pile",
      "lore": "Simple, flexible, and ready to transport solid goods.",
-     "img": "/assets/historia/cat/sack_pile.webp"
+     "img": "/assets/historia/cat/sack_pile.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sack_small",
      "name": "Sacks",
      "sub": "Small",
      "lore": "Small sack for small grains.",
-     "img": "/assets/historia/cat/sack_small.webp"
+     "img": "/assets/historia/cat/sack_small.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "shelf",
      "name": "Shelf",
      "sub": "",
      "lore": "A necessity for efficient use of space in busy areas.",
-     "img": "/assets/historia/cat/shelf.webp"
+     "img": "/assets/historia/cat/shelf.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cupboard_e_i",
      "name": "Cupboard",
      "sub": "1.5-wide 3-tall - Wooden",
      "lore": "",
-     "img": "/assets/historia/cat/cupboard_e_i.webp"
+     "img": "/assets/historia/cat/cupboard_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -2312,56 +4162,104 @@
      "name": "Three Legged Table",
      "sub": "Marble Top - Bronze Legs",
      "lore": "The proper material to survive any olive oil or wine stains.",
-     "img": "/assets/historia/cat/bronze_table_with_marble_top.webp"
+     "img": "/assets/historia/cat/bronze_table_with_marble_top.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "fancy_wooden_table",
      "name": "Four Legged Table",
      "sub": "Fancy - Wood",
      "lore": "With a mosaic table top and finely carved wood, this ranks among the most costly of tables.",
-     "img": "/assets/historia/cat/fancy_wooden_table.webp"
+     "img": "/assets/historia/cat/fancy_wooden_table.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "standing_table",
      "name": "Standing Table",
      "sub": "",
      "lore": "A table, but higher, lest the master of the household need to bend down to read.",
-     "img": "/assets/historia/cat/standing_table.webp"
+     "img": "/assets/historia/cat/standing_table.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "three_legged_table",
      "name": "Three Legged Table",
      "sub": "Wood",
      "lore": "More stable than the average four legged table, and requires less wood.",
-     "img": "/assets/historia/cat/three_legged_table.webp"
+     "img": "/assets/historia/cat/three_legged_table.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "three_legged_table_with_supports",
      "name": "Three Legged Table",
      "sub": "Marble Top - Wood Legs",
      "lore": "Well suited for dinner parties so that all may gather round and converse.",
-     "img": "/assets/historia/cat/three_legged_table_with_supports.webp"
+     "img": "/assets/historia/cat/three_legged_table_with_supports.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_stool_table",
      "name": "Stool Table",
      "sub": "Wooden",
      "lore": "The perfect place for oil lamps or small plants.",
-     "img": "/assets/historia/cat/wooden_stool_table.webp"
+     "img": "/assets/historia/cat/wooden_stool_table.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_table",
      "name": "Four Legged Table",
      "sub": "Wood",
      "lore": "Well crafted and stained to last a century.",
-     "img": "/assets/historia/cat/wooden_table.webp"
+     "img": "/assets/historia/cat/wooden_table.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_table_1",
      "name": "Four Legged Table",
      "sub": "Wood",
      "lore": "Made of simple, sturdy wood - an expensive commodity in the Ancient Mediterranean.",
-     "img": "/assets/historia/cat/wooden_table_1.webp"
+     "img": "/assets/historia/cat/wooden_table_1.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -2374,189 +4272,351 @@
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll.webp"
+     "img": "/assets/historia/cat/carpet_roll.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_1",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_1.webp"
+     "img": "/assets/historia/cat/carpet_roll_1.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_2",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_2.webp"
+     "img": "/assets/historia/cat/carpet_roll_2.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_3",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_3.webp"
+     "img": "/assets/historia/cat/carpet_roll_3.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_4",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_4.webp"
+     "img": "/assets/historia/cat/carpet_roll_4.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_5",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_5.webp"
+     "img": "/assets/historia/cat/carpet_roll_5.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_6",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_6.webp"
+     "img": "/assets/historia/cat/carpet_roll_6.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_7",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_7.webp"
+     "img": "/assets/historia/cat/carpet_roll_7.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "carpet_roll_8",
      "name": "Carpet Roll",
      "sub": "",
      "lore": "A comfortable home decoration imported from Persia and other distants lands.",
-     "img": "/assets/historia/cat/carpet_roll_8.webp"
+     "img": "/assets/historia/cat/carpet_roll_8.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "clothesline_1",
      "name": "Clothesline",
      "sub": "",
      "lore": "Clothes have to dry themselves somewhere in the crowded city streets.",
-     "img": "/assets/historia/cat/clothesline_1.webp"
+     "img": "/assets/historia/cat/clothesline_1.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "clothesline_2",
      "name": "Clothesline",
      "sub": "",
      "lore": "Clothes have to dry themselves somewhere in the crowded city streets.",
-     "img": "/assets/historia/cat/clothesline_2.webp"
+     "img": "/assets/historia/cat/clothesline_2.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "clothesline_3",
      "name": "Clothesline",
      "sub": "",
      "lore": "Clothes have to dry themselves somewhere in the crowded city streets.",
-     "img": "/assets/historia/cat/clothesline_3.webp"
+     "img": "/assets/historia/cat/clothesline_3.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "clothesline_1_entity_e_i",
      "name": "Clothesline",
      "sub": "5 Wide - Entity",
      "lore": "",
-     "img": "/assets/historia/cat/clothesline_1_entity_e_i.webp"
+     "img": "/assets/historia/cat/clothesline_1_entity_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "clothesline_2_entity_e_i",
      "name": "Clothesline",
      "sub": "5 Wide - Entity",
      "lore": "",
-     "img": "/assets/historia/cat/clothesline_2_entity_e_i.webp"
+     "img": "/assets/historia/cat/clothesline_2_entity_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "clothesline_3_entity_e_i",
      "name": "Clothesline",
      "sub": "3 Wide - Entity",
      "lore": "",
-     "img": "/assets/historia/cat/clothesline_3_entity_e_i.webp"
+     "img": "/assets/historia/cat/clothesline_3_entity_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "doorway_awning_green",
      "name": "Doorway Awning",
      "sub": "Green",
      "lore": "Good for keeping customers cool on a summer's day.",
-     "img": "/assets/historia/cat/doorway_awning_green.webp"
+     "img": "/assets/historia/cat/doorway_awning_green.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "doorway_awning_white",
      "name": "Doorway Awning",
      "sub": "White",
      "lore": "It can be necessary to hide from Sol some days.",
-     "img": "/assets/historia/cat/doorway_awning_white.webp"
+     "img": "/assets/historia/cat/doorway_awning_white.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "folded_clothes",
      "name": "Folded Clothes",
      "sub": "",
      "lore": "You wouldn't want a wrinkly toga, would you?",
-     "img": "/assets/historia/cat/folded_clothes.webp"
+     "img": "/assets/historia/cat/folded_clothes.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hanging_cloth",
      "name": "Hanging Cloth",
      "sub": "",
      "lore": "Fits nicely over a railing (trapdoor).",
-     "img": "/assets/historia/cat/hanging_cloth.webp"
+     "img": "/assets/historia/cat/hanging_cloth.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hanging_cloth_1",
      "name": "Hanging Cloth",
      "sub": "",
      "lore": "Fits nicely over a railing (trapdoor).",
-     "img": "/assets/historia/cat/hanging_cloth_1.webp"
+     "img": "/assets/historia/cat/hanging_cloth_1.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hanging_cloth_2",
      "name": "Hanging Cloth",
      "sub": "",
      "lore": "Fits nicely over a railing (trapdoor).",
-     "img": "/assets/historia/cat/hanging_cloth_2.webp"
+     "img": "/assets/historia/cat/hanging_cloth_2.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "portico_awning_blue",
      "name": "Awning",
      "sub": "Blue",
      "lore": "Sometimes we need a little more shade than the portico can offer.",
-     "img": "/assets/historia/cat/portico_awning_blue.webp"
+     "img": "/assets/historia/cat/portico_awning_blue.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "portico_awning_red",
      "name": "Awning",
      "sub": "Red",
      "lore": "Sometimes we need a little more shade than the portico can offer.",
-     "img": "/assets/historia/cat/portico_awning_red.webp"
+     "img": "/assets/historia/cat/portico_awning_red.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "tarp_pile",
      "name": "Tarp Pile",
      "sub": "",
      "lore": "Used to protect large trade goods from the elements",
-     "img": "/assets/historia/cat/tarp_pile.webp"
+     "img": "/assets/historia/cat/tarp_pile.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "tarp_pile_1",
      "name": "Tarp Pile",
      "sub": "Large",
      "lore": "Used to protect large trade goods from the elements",
-     "img": "/assets/historia/cat/tarp_pile_1.webp"
+     "img": "/assets/historia/cat/tarp_pile_1.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "market_stall_4x3_e_i",
      "name": "Market Stall",
      "sub": "4-wide 3-deep",
      "lore": "",
-     "img": "/assets/historia/cat/market_stall_4x3_e_i.webp"
+     "img": "/assets/historia/cat/market_stall_4x3_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "market_stall_5x3_e_i",
      "name": "Market Stall",
      "sub": "5-wide 3-deep",
      "lore": "",
-     "img": "/assets/historia/cat/market_stall_5x3_e_i.webp"
+     "img": "/assets/historia/cat/market_stall_5x3_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -2569,112 +4629,208 @@
      "name": "Fallen Leaves",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/fallen_leaves.webp"
+     "img": "/assets/historia/cat/fallen_leaves.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "flowers_in_vase",
      "name": "Flowers in Vase",
      "sub": "",
      "lore": "Yellow flowers sprouting out of a vase.",
-     "img": "/assets/historia/cat/flowers_in_vase.webp"
+     "img": "/assets/historia/cat/flowers_in_vase.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "flower_basket_lavender",
      "name": "Flower Basket",
      "sub": "Lavender",
      "lore": "Adds a calming aroma to any portico.",
-     "img": "/assets/historia/cat/flower_basket_lavender.webp"
+     "img": "/assets/historia/cat/flower_basket_lavender.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "flower_basket_white",
      "name": "Flower Basket",
      "sub": "White",
      "lore": "For hanging a bit of life and color.",
-     "img": "/assets/historia/cat/flower_basket_white.webp"
+     "img": "/assets/historia/cat/flower_basket_white.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "flower_basket_yellow",
      "name": "Flower Basket",
      "sub": "Yellow",
      "lore": "For hanging a bit of life and color.",
-     "img": "/assets/historia/cat/flower_basket_yellow.webp"
+     "img": "/assets/historia/cat/flower_basket_yellow.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "flower_pot_1",
      "name": "Flower Pot",
      "sub": "",
      "lore": "A decoration for a stool or pedestal.",
-     "img": "/assets/historia/cat/flower_pot_1.webp"
+     "img": "/assets/historia/cat/flower_pot_1.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "flower_pot_on_stand",
      "name": "Flower Pot on Stand",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/flower_pot_on_stand.webp"
+     "img": "/assets/historia/cat/flower_pot_on_stand.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_clay_pot_white_flowers",
      "name": "Large Clay Pot",
      "sub": "White Flowers",
      "lore": "",
-     "img": "/assets/historia/cat/large_clay_pot_white_flowers.webp"
+     "img": "/assets/historia/cat/large_clay_pot_white_flowers.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "large_clay_pot_yellow_flowers",
      "name": "Large Clay Pot",
      "sub": "Yellow Flowers",
      "lore": "",
-     "img": "/assets/historia/cat/large_clay_pot_yellow_flowers.webp"
+     "img": "/assets/historia/cat/large_clay_pot_yellow_flowers.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "leaf_tip_acacia",
      "name": "Leaf Tips - Deciduous",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/leaf_tip_acacia.webp"
+     "img": "/assets/historia/cat/leaf_tip_acacia.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "leaf_tip_cypress",
      "name": "Leaf Tips - Evergreen",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/leaf_tip_cypress.webp"
+     "img": "/assets/historia/cat/leaf_tip_cypress.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "leaf_tip_cypress_top",
      "name": "Leaf Tips - Evergreen",
      "sub": "Top",
      "lore": "",
-     "img": "/assets/historia/cat/leaf_tip_cypress_top.webp"
+     "img": "/assets/historia/cat/leaf_tip_cypress_top.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "potted_date_palm_e_i",
      "name": "Potted Date Palm",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/potted_date_palm_e_i.webp"
+     "img": "/assets/historia/cat/potted_date_palm_e_i.webp",
+     "make": {
+      "from": "brick",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wreath",
      "name": "Wreath",
      "sub": "",
      "lore": "Decorations for spaces public and private, sometimes symbolizing the cycles of life.",
-     "img": "/assets/historia/cat/wreath.webp"
+     "img": "/assets/historia/cat/wreath.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "garland_2",
      "name": "Garland",
      "sub": "",
      "lore": "Excellent for filling space between columns.",
-     "img": "/assets/historia/cat/garland_2.webp"
+     "img": "/assets/historia/cat/garland_2.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "garland_3",
      "name": "Garland",
      "sub": "",
      "lore": "Laurel for victory, oak for wisdom, ivy for rebirth.",
-     "img": "/assets/historia/cat/garland_3.webp"
+     "img": "/assets/historia/cat/garland_3.webp",
+     "make": {
+      "from": "short_grass",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -2687,203 +4843,377 @@
      "name": "Auger",
      "sub": "",
      "lore": "For drilling holes in a piece of wood.",
-     "img": "/assets/historia/cat/auger.webp"
+     "img": "/assets/historia/cat/auger.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "auger_plank",
      "name": "Auger and Plank",
      "sub": "",
      "lore": "Looks like someone has been drilling away.",
-     "img": "/assets/historia/cat/auger_plank.webp"
+     "img": "/assets/historia/cat/auger_plank.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "axe",
      "name": "Axe",
      "sub": "",
      "lore": "For splitting pieces of wood.",
-     "img": "/assets/historia/cat/axe.webp"
+     "img": "/assets/historia/cat/axe.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "axe_log",
      "name": "Axe on a Log",
      "sub": "",
      "lore": "Woodcutting is hard work.",
-     "img": "/assets/historia/cat/axe_log.webp"
+     "img": "/assets/historia/cat/axe_log.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "broom",
      "name": "Broom",
      "sub": "",
      "lore": "Sweep away the refuse!",
-     "img": "/assets/historia/cat/broom.webp"
+     "img": "/assets/historia/cat/broom.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "chisel_and_hammer",
      "name": "Chisel and Hammer",
      "sub": "",
      "lore": "The most essential tools of any stonemason.",
-     "img": "/assets/historia/cat/chisel_and_hammer.webp"
+     "img": "/assets/historia/cat/chisel_and_hammer.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "compass",
      "name": "Compass",
      "sub": "",
      "lore": "For getting stone or wood measurements just right.",
-     "img": "/assets/historia/cat/compass.webp"
+     "img": "/assets/historia/cat/compass.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "crane",
      "name": "Crane",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/crane.webp"
+     "img": "/assets/historia/cat/crane.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cut_beam",
      "name": "Cut Beam",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/cut_beam.webp"
+     "img": "/assets/historia/cat/cut_beam.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cut_beam_1",
      "name": "Cut Beam 1",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/cut_beam_1.webp"
+     "img": "/assets/historia/cat/cut_beam_1.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cut_log",
      "name": "Cut Log",
      "sub": "",
      "lore": "A partially cut log.",
-     "img": "/assets/historia/cat/cut_log.webp"
+     "img": "/assets/historia/cat/cut_log.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "drill",
      "name": "Drill",
      "sub": "",
      "lore": "Used for drilling holes in stone, sometimes to cut slabs apart.",
-     "img": "/assets/historia/cat/drill.webp"
+     "img": "/assets/historia/cat/drill.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "drill_stone",
      "name": "Drill on a Stone Slab",
      "sub": "",
      "lore": "A stonemason has been in the process of cutting this slab of stone.",
-     "img": "/assets/historia/cat/drill_stone.webp"
+     "img": "/assets/historia/cat/drill_stone.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hand_plane",
      "name": "Hand Plane",
      "sub": "",
      "lore": "For shaving and smoothing down wood.",
-     "img": "/assets/historia/cat/hand_plane.webp"
+     "img": "/assets/historia/cat/hand_plane.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hand_plane_beam",
      "name": "Hand Plane on a Beam",
      "sub": "",
      "lore": "A woodworker has been finishing off this beam of wood.",
-     "img": "/assets/historia/cat/hand_plane_beam.webp"
+     "img": "/assets/historia/cat/hand_plane_beam.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "latrine",
      "name": "Latrine",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/latrine.webp"
+     "img": "/assets/historia/cat/latrine.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "measuring_square",
      "name": "Measuring Square",
      "sub": "",
      "lore": "For checking the perfection of a brick or ensuring lines are straight.",
-     "img": "/assets/historia/cat/measuring_square.webp"
+     "img": "/assets/historia/cat/measuring_square.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "measuring_square_stone",
      "name": "Measuring Square on a Stone",
      "sub": "",
      "lore": "A quality check on this slab is in process.",
-     "img": "/assets/historia/cat/measuring_square_stone.webp"
+     "img": "/assets/historia/cat/measuring_square_stone.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "measuring_stick",
      "name": "Measuring Stick",
      "sub": "",
      "lore": "A large ruler.",
-     "img": "/assets/historia/cat/measuring_stick.webp"
+     "img": "/assets/historia/cat/measuring_stick.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "pickaxe",
      "name": "Pickaxe",
      "sub": "",
      "lore": "The miner and trenchdigger's best friend.",
-     "img": "/assets/historia/cat/pickaxe.webp"
+     "img": "/assets/historia/cat/pickaxe.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "saw",
      "name": "Saw",
      "sub": "",
      "lore": "Instead of wood, this saw is used to saw apart slabs of stone.",
-     "img": "/assets/historia/cat/saw.webp"
+     "img": "/assets/historia/cat/saw.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sledgehammer",
      "name": "Sledgehammer",
      "sub": "",
      "lore": "Often used with a wedge to split apart wood with more precision.",
-     "img": "/assets/historia/cat/sledgehammer.webp"
+     "img": "/assets/historia/cat/sledgehammer.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "spansaw",
      "name": "Spansaw",
      "sub": "",
      "lore": "Used to cut logs and beams.",
-     "img": "/assets/historia/cat/spansaw.webp"
+     "img": "/assets/historia/cat/spansaw.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "spansaw_log",
      "name": "Spansaw on a Beam",
      "sub": "",
      "lore": "This beam is in the process of being cut.",
-     "img": "/assets/historia/cat/spansaw_log.webp"
+     "img": "/assets/historia/cat/spansaw_log.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "t_beam",
      "name": "T Beam",
      "sub": "",
      "lore": "Where one beam ends to support another.",
-     "img": "/assets/historia/cat/t_beam.webp"
+     "img": "/assets/historia/cat/t_beam.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wedge",
      "name": "Wedge",
      "sub": "",
      "lore": "Often used with a sledgehammer to split apart wood with more precision.",
-     "img": "/assets/historia/cat/wedge.webp"
+     "img": "/assets/historia/cat/wedge.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wedge_log",
      "name": "Wedge in a Log",
      "sub": "",
      "lore": "A log about to be split.",
-     "img": "/assets/historia/cat/wedge_log.webp"
+     "img": "/assets/historia/cat/wedge_log.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "woodworking_tools_wall",
      "name": "Woodworking Tools",
      "sub": "Wall-mounted",
      "lore": "A carpenter's tools hanging on a wall mount.",
-     "img": "/assets/historia/cat/woodworking_tools_wall.webp"
+     "img": "/assets/historia/cat/woodworking_tools_wall.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "hand_mill_e_i",
      "name": "Hand Mill",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/hand_mill_e_i.webp"
+     "img": "/assets/historia/cat/hand_mill_e_i.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   },
@@ -2896,105 +5226,195 @@
      "name": "Bathhouse Sandals",
      "sub": "",
      "lore": "For protecting feet from the slippery or hot floors of the bathhouse.",
-     "img": "/assets/historia/cat/bathhouse_sandals.webp"
+     "img": "/assets/historia/cat/bathhouse_sandals.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "cosmetic_articles",
      "name": "Cosmetic Articles",
      "sub": "Mirrors - Jars - Combs",
      "lore": "A wealthy Roman woman's best friends.",
-     "img": "/assets/historia/cat/cosmetic_articles.webp"
+     "img": "/assets/historia/cat/cosmetic_articles.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "dumbbells_medium",
      "name": "Dumbbells",
      "sub": "Medium",
      "lore": "A staple for any exercise yard at the bathhouse.",
-     "img": "/assets/historia/cat/dumbbells_medium.webp"
+     "img": "/assets/historia/cat/dumbbells_medium.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "dumbbells_small",
      "name": "Dumbbells",
      "sub": "Small",
      "lore": "We all have to start somewhere.",
-     "img": "/assets/historia/cat/dumbbells_small.webp"
+     "img": "/assets/historia/cat/dumbbells_small.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "lifting_stone",
      "name": "Lifting Stone",
      "sub": "",
      "lore": "Chiseled into an exercise device with indentations to grip the stone.",
-     "img": "/assets/historia/cat/lifting_stone.webp"
+     "img": "/assets/historia/cat/lifting_stone.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "lararium",
      "name": "Lararium",
      "sub": "Polychrome",
      "lore": "A small shrine dedicated to \"Lares\", or spirits overseeing the household.",
-     "img": "/assets/historia/cat/lararium.webp"
+     "img": "/assets/historia/cat/lararium.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "rope_pile",
      "name": "Rope Pile",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/rope_pile.webp"
+     "img": "/assets/historia/cat/rope_pile.webp",
+     "make": {
+      "from": "white_wool",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "scale",
      "name": "Scale",
      "sub": "",
      "lore": "A necessity for facilitating trade.",
-     "img": "/assets/historia/cat/scale.webp"
+     "img": "/assets/historia/cat/scale.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "scroll_box",
      "name": "Scroll Box",
      "sub": "",
      "lore": "Imperial decrees must be kept safe from dirt, mud, and rain.",
-     "img": "/assets/historia/cat/scroll_box.webp"
+     "img": "/assets/historia/cat/scroll_box.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "scrolls_on_floor",
      "name": "Scrolls",
      "sub": "",
      "lore": "Fascinating writings about Plato, Vitruvius, and grain shipments.",
-     "img": "/assets/historia/cat/scrolls_on_floor.webp"
+     "img": "/assets/historia/cat/scrolls_on_floor.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "sponge_stick",
      "name": "Sponge Stick",
      "sub": "",
      "lore": "The essential tool for cleaning oneself after a visit to the latrines.",
-     "img": "/assets/historia/cat/sponge_stick.webp"
+     "img": "/assets/historia/cat/sponge_stick.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "thurible",
      "name": "Thurible",
      "sub": "",
      "lore": "An incense burner used for ceremonial purposes.",
-     "img": "/assets/historia/cat/thurible.webp"
+     "img": "/assets/historia/cat/thurible.webp",
+     "make": {
+      "from": "iron_nugget",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "tripod_pot_hanger_e_i",
      "name": "Tripod Pot Hanger",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/tripod_pot_hanger_e_i.webp"
+     "img": "/assets/historia/cat/tripod_pot_hanger_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "wooden_crib_e_i",
      "name": "Wooden Crib",
      "sub": "",
      "lore": "",
-     "img": "/assets/historia/cat/wooden_crib_e_i.webp"
+     "img": "/assets/historia/cat/wooden_crib_e_i.webp",
+     "make": {
+      "from": "planks",
+      "via": [
+       "stonecutter"
+      ]
+     }
     },
     {
      "id": "standing_water_bowl",
      "name": "Standing Water Bowl",
      "sub": "Marble",
      "lore": "A bird's favorite venue for a bath in the garden.",
-     "img": "/assets/historia/cat/standing_water_bowl.webp"
+     "img": "/assets/historia/cat/standing_water_bowl.webp",
+     "make": {
+      "from": "stone",
+      "via": [
+       "stonecutter"
+      ]
+     }
     }
    ]
   }
@@ -3541,7 +5961,13 @@
    "name": "Priest",
    "imgs": [
     "/assets/historia/citizens/priest-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "guard",
@@ -3559,35 +5985,65 @@
     "/assets/historia/citizens/guard-9.webp",
     "/assets/historia/citizens/guard-10.webp",
     "/assets/historia/citizens/guard-11.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "baker",
    "name": "Baker",
    "imgs": [
     "/assets/historia/citizens/baker-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "potter",
    "name": "Potter",
    "imgs": [
     "/assets/historia/citizens/potter-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "sculptor",
    "name": "Sculptor",
    "imgs": [
     "/assets/historia/citizens/sculptor-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "plasterer",
    "name": "Plasterer",
    "imgs": [
     "/assets/historia/citizens/plasterer-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "farmer",
@@ -3596,28 +6052,52 @@
     "/assets/historia/citizens/farmer-0.webp",
     "/assets/historia/citizens/farmer-1.webp",
     "/assets/historia/citizens/farmer-2.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "fisherman",
    "name": "Fisherman",
    "imgs": [
     "/assets/historia/citizens/fisherman-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "gardener",
    "name": "Gardener",
    "imgs": [
     "/assets/historia/citizens/gardener-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "washer_woman",
    "name": "Washer Woman",
    "imgs": [
     "/assets/historia/citizens/washer_woman-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "well_woman",
@@ -3626,14 +6106,26 @@
     "/assets/historia/citizens/well_woman-0.webp",
     "/assets/historia/citizens/well_woman-1.webp",
     "/assets/historia/citizens/well_woman-2.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "street_cleaner",
    "name": "Street Cleaner",
    "imgs": [
     "/assets/historia/citizens/street_cleaner-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "worker",
@@ -3646,7 +6138,13 @@
     "/assets/historia/citizens/worker-4.webp",
     "/assets/historia/citizens/worker-5.webp",
     "/assets/historia/citizens/worker-6.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "runner",
@@ -3660,21 +6158,39 @@
    "name": "Cloaked Man",
    "imgs": [
     "/assets/historia/citizens/cloaked_man-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "oldbeggar",
    "name": "Old Beggar",
    "imgs": [
     "/assets/historia/citizens/oldbeggar-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   },
   {
    "id": "beggar",
    "name": "Beggar",
    "imgs": [
     "/assets/historia/citizens/beggar-0.webp"
-   ]
+   ],
+   "make": {
+    "from": "ender_eye",
+    "via": [
+     "stonecutter"
+    ]
+   }
   }
  ],
  "townsfolk": [
@@ -6045,5 +8561,51 @@
   "marketingscreenshot_7",
   "marketingscreenshot_8",
   "marketingscreenshot_9"
- ]
+ ],
+ "ingredients": {
+  "apple": {
+   "name": "Apple",
+   "img": "/assets/historia/ing/apple.webp"
+  },
+  "bread": {
+   "name": "Bread",
+   "img": "/assets/historia/ing/bread.webp"
+  },
+  "brick": {
+   "name": "Brick",
+   "img": "/assets/historia/ing/brick.webp"
+  },
+  "ender_eye": {
+   "name": "Eye of Ender",
+   "img": "/assets/historia/ing/ender_eye.webp"
+  },
+  "fish": {
+   "name": "Raw Cod",
+   "img": "/assets/historia/ing/fish.webp"
+  },
+  "iron_nugget": {
+   "name": "Iron Nugget",
+   "img": "/assets/historia/ing/iron_nugget.webp"
+  },
+  "painting": {
+   "name": "Painting",
+   "img": "/assets/historia/ing/painting.webp"
+  },
+  "planks": {
+   "name": "Any planks",
+   "img": "/assets/historia/ing/planks.webp"
+  },
+  "short_grass": {
+   "name": "Short Grass",
+   "img": "/assets/historia/ing/short_grass.webp"
+  },
+  "stone": {
+   "name": "Stone",
+   "img": "/assets/historia/ing/stone.webp"
+  },
+  "white_wool": {
+   "name": "White Wool",
+   "img": "/assets/historia/ing/white_wool.webp"
+  }
+ }
 }

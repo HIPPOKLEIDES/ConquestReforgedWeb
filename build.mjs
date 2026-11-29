@@ -700,7 +700,14 @@ function buildHistoria() {
   const townsfolk = (d.townsfolk || []).map((src) => `<img src="${src}" alt="" loading="lazy" width="88" height="88">`).join('');
   const double = d.doubleSlabs.map((s) => `<div class="ds${s.base ? ' has-base' : ''}"><div class="ds-img">${s.base ? `<img class="base" src="${s.base}" alt="" loading="lazy">` : ''}<img class="top" src="${s.img}" alt="" loading="lazy"></div><span class="ds-name">${esc(s.name)}</span></div>`).join('');
   const tabs = `<button type="button" class="on" data-group="" role="tab" aria-selected="true">All <small>${nItems}</small></button>` + d.groups.map((g) => `<button type="button" data-group="${g.key}" role="tab" aria-selected="false">${esc(g.label)} <small>${g.items.length}</small></button>`).join('');
-  const items = d.groups.flatMap((g) => g.items.map((it) => `<div class="item" data-group="${g.key}" data-search="${esc(`${it.name} ${it.sub} ${g.label}`.toLowerCase())}"><img src="${it.img}" alt="" loading="lazy" width="96" height="96"><b>${esc(it.name)}</b>${it.sub ? `<i>${esc(it.sub)}</i>` : ''}${it.note ? `<em class="note">${esc(it.note)}</em>` : ''}${it.lore ? `<span class="lore">${esc(it.lore)}</span>` : ''}</div>`)).join('');
+  // tooltip: the pack's lore line + what the block is made from in survival (make_data.py recipes)
+  const ING = d.ingredients || {};
+  const VIA = { stonecutter: 'in the stonecutter', 'crafting table': 'at the crafting table' };
+  const make = (m) => (m && ING[m.from]
+    ? `<span class="make"><img src="${ING[m.from].img}" alt="" width="32" height="32" loading="lazy"><span><span class="mk-from">${esc(ING[m.from].name)}</span><span class="mk-via">${esc(m.via.map((v) => VIA[v] || v).join(', then '))}</span></span></span>`
+    : '');
+  const tip = (it) => (it.lore || it.make ? `<span class="tip">${it.lore ? `<span class="lore">${esc(it.lore)}</span>` : ''}${make(it.make)}</span>` : '');
+  const items = d.groups.flatMap((g) => g.items.map((it) => `<div class="item" data-group="${g.key}" data-search="${esc(`${it.name} ${it.sub} ${g.label}`.toLowerCase())}"><img src="${it.img}" alt="" loading="lazy" width="96" height="96"><b>${esc(it.name)}</b>${it.sub ? `<i>${esc(it.sub)}</i>` : ''}${it.note ? `<em class="note">${esc(it.note)}</em>` : ''}${tip(it)}</div>`)).join('');
   // armoury: piece buttons (grouped by slot), trim chips, material swatches + the data the page script recolours with
   const A = d.armor || { pieces: [], patterns: [], materials: [] };
   const slotLabel = { helmet: 'Helmets', chestplate: 'Chestplates', leggings: 'Leggings', boots: 'Boots' };

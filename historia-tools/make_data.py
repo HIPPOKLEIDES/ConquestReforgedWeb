@@ -161,6 +161,132 @@ def build_armor():
     return armor
 
 
+# ---- survival recipes: what each catalogue block / citizen is made from (the pack's recipes/, stonecutter or
+# crafting table), with an icon per ingredient from the pack's own retexture (RP_hrmn)
+RECIPES = os.path.join(BP, 'recipes')
+RP_TEX = os.path.join(CONTENT, 'resource_packs/RP_hrmn/textures')
+# ingredient (identifier or tag without "minecraft:") -> (in-game name, icon kind, texture)
+INGREDIENTS = {
+    'stone': ('Stone', 'cube', 'blocks/stone'),
+    'planks': ('Any planks', 'cube', 'blocks/planks_oak'),  # a tag: every kind of planks works
+    'white_wool': ('White Wool', 'cube', 'blocks/wool_colored_white'),
+    'brick': ('Brick', 'item', 'items/brick'),
+    'iron_nugget': ('Iron Nugget', 'item', 'items/iron_nugget'),
+    'painting': ('Painting', 'item', 'items/painting'),
+    'short_grass': ('Short Grass', 'grass', 'blocks/tallgrass'),
+    'apple': ('Apple', 'item', 'items/apple'),
+    'bread': ('Bread', 'item', 'items/bread'),
+    'fish': ('Raw Cod', 'item', 'items/fish_raw'),
+    'ender_eye': ('Eye of Ender', 'item', 'items/ender_eye'),
+}
+STATIONS = {'stonecutter': 'stonecutter', 'crafting_table': 'crafting table'}
+GRASS_TINT = (145, 189, 89)  # the plains grass colour; the texture is grey and tinted in game
+
+
+def iso_cube(tex, size=64, ss=4):
+    """Inventory-style isometric cube from one 16px block texture (top, left and right faces shaded)."""
+    import numpy as np
+    t = np.array(tex.convert('RGBA')).astype(np.float64)
+    th, tw = t.shape[:2]
+    S = size * ss
+    ys, xs = np.mgrid[0:S, 0:S] + 0.5
+    out = np.zeros((S, S, 4))
+    def face(o, a, b, shade):
+        # pixels p = o + u*a + v*b with 0 <= u, v < 1
+        det = a[0] * b[1] - a[1] * b[0]
+        px, py = xs - o[0], ys - o[1]
+        u = (px * b[1] - py * b[0]) / det
+        v = (a[0] * py - a[1] * px) / det
+        m = (u >= 0) & (u < 1) & (v >= 0) & (v < 1)
+        tx = np.clip((u[m] * tw).astype(int), 0, tw - 1)
+        ty = np.clip((v[m] * th).astype(int), 0, th - 1)
+        c = t[ty, tx]
+        out[m] = np.concatenate([c[:, :3] * shade, c[:, 3:]], axis=1)
+    q = S / 4
+    face((S / 2, 0), (S / 2, q), (-S / 2, q), 1.0)          # top
+    face((0, q), (S / 2, q), (0, S / 2), 0.8)               # left
+    face((S / 2, 2 * q), (S / 2, -q), (0, S / 2), 0.62)     # right
+    im = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8))
+    return im.resize((size, size), Image.LANCZOS)
+
+
+def ingredient_icon(key, dest):
+    name, kind, tex = INGREDIENTS[key]
+    im = Image.open(os.path.join(RP_TEX, tex + '.png')).convert('RGBA')
+    if kind == 'cube':
+        im = iso_cube(im)
+    else:
+        if kind == 'grass':
+            px = im.load()
+            for y in range(im.height):
+                for x in range(im.width):
+                    r, g, b, a = px[x, y]
+                    px[x, y] = (r * GRASS_TINT[0] // 255, g * GRASS_TINT[1] // 255, b * GRASS_TINT[2] // 255, a)
+        im = im.resize((64, 64), Image.NEAREST)  # pixel art: whole pixels, so it stays crisp at 32px too
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    im.save(dest, 'WEBP', lossless=True)
+
+
+def build_recipes(data):
+    """Adds `make` ({from, via: [stations in order]}) to every catalogue item and citizen that has a recipe, and
+    the `ingredients` (name + icon) they refer to."""
+    by_out = {}
+    for dp, _, fn in os.walk(RECIPES):
+        for f in fn:
+            if not f.endswith('.json'):
+                continue
+            j = read_json(os.path.join(dp, f))
+            r = next(v for k, v in j.items() if k.startswith('minecraft:recipe'))
+            res = r['result'][0] if isinstance(r['result'], list) else r['result']
+            ing = r.get('ingredients') or list(r.get('key', {}).values())
+            if len(ing) != 1:
+                continue  # the creative tools (wool + stick); not in the catalogue
+            i = ing[0] if isinstance(ing[0], dict) else {'item': ing[0]}
+            station = next((STATIONS[t] for t in r.get('tags', []) if t in STATIONS), None)
+            by_out.setdefault(res if isinstance(res, str) else res['item'], (i.get('item') or i.get('tag'), station))
+
+    def chain(ident, depth=0):
+        if ident not in by_out or depth > 4:
+            return None
+        src, station = by_out[ident]
+        if src.startswith('rmnmshp:'):  # made from another Historia block (e.g. a painting's entity version)
+            c = chain(src, depth + 1)
+            return c and {'from': c['from'], 'via': c['via'] + [station]}
+        return {'from': src.split(':', 1)[1], 'via': [station]}
+
+    used, missing = set(), []
+    for g in data['groups']:
+        for it in g['items']:
+            m = chain('rmnmshp:' + it['id'])
+            if m and m['from'] in INGREDIENTS:
+                it['make'] = m; used.add(m['from'])
+            else:
+                it.pop('make', None); missing.append(it['id'] + (f" ({m['from']})" if m else ''))
+    for c in data['citizens']:
+        m = chain(f"rmnmshp:{c['id']}_e_i")
+        if m and m['from'] in INGREDIENTS:
+            c['make'] = m; used.add(m['from'])
+        else:
+            c.pop('make', None)
+    data['ingredients'] = {}
+    for key in sorted(used):
+        img = f'/assets/historia/ing/{key}.webp'
+        ingredient_icon(key, os.path.join(SITE, 'src' + img))
+        data['ingredients'][key] = {'name': INGREDIENTS[key][0], 'img': img}
+    if missing:
+        print('no recipe for', ', '.join(missing))
+    print(sum('make' in it for g in data['groups'] for it in g['items']), 'catalogue items and',
+          sum('make' in c for c in data['citizens']), 'citizens with a recipe |', len(used), 'ingredients')
+    return data
+
+
+# python make_data.py recipes  -> only (re)add the survival recipes (everything else in historia.json is kept)
+if len(sys.argv) > 1 and sys.argv[1] == 'recipes':
+    data = build_recipes(json.load(open(DATA, encoding='utf8')))
+    json.dump(data, open(DATA, 'w', encoding='utf8'), indent=1, ensure_ascii=False)
+    sys.exit()
+
+
 # python make_data.py armor  -> only rebuild the armoury (everything else in historia.json is kept)
 if len(sys.argv) > 1 and sys.argv[1] == 'armor':
     data = json.load(open(DATA, encoding='utf8'))
@@ -330,5 +456,6 @@ for root in (os.path.join(CONTENT, 'resource_packs/RP_hrmn/textures'), os.path.j
     for dp, dn, fn in os.walk(root):
         n_textures += sum(1 for f in fn if f.lower().endswith(('.png', '.tga')) and not SKIP_TEX.search(os.path.join(dp, f)))
 
-json.dump({'textures': n_textures, 'groups': groups, 'doubleSlabs': double, 'mobs': mobs, 'citizens': citizens, 'townsfolk': townsfolk, 'armor': armor, 'shots': shots}, open(DATA, 'w', encoding='utf8'), indent=1, ensure_ascii=False)
+data = build_recipes({'textures': n_textures, 'groups': groups, 'doubleSlabs': double, 'mobs': mobs, 'citizens': citizens, 'townsfolk': townsfolk, 'armor': armor, 'shots': shots})
+json.dump(data, open(DATA, 'w', encoding='utf8'), indent=1, ensure_ascii=False)
 print(n_textures, 'textures |', len(groups), 'groups', sum(len(g['items']) for g in groups), 'items |', len(double), 'double slabs |', len(mobs), 'mobs |', len(citizens), 'citizens |', len(townsfolk), 'townsfolk |', len(shots), 'shots')
