@@ -155,8 +155,19 @@ section { position: relative; }
 .item img { width: 96px; height: 96px; display: block; margin: 0 auto; }
 .item b { display: block; margin-top: 6px; font: 600 .88rem/1.2 var(--body); color: var(--ink); }
 .item i { display: block; font-size: .78rem; line-height: 1.25; color: var(--muted); }
-.item .lore { position: absolute; left: 50%; bottom: calc(100% + 6px); width: 230px; margin-left: -115px; padding: 10px 12px; background: var(--ink); color: rgba(251, 248, 242, .9); border: 1px solid rgba(200, 162, 76, .4); border-radius: var(--radius); font-size: .85rem; font-style: italic; line-height: 1.35; opacity: 0; pointer-events: none; transform: translateY(4px); transition: opacity .2s, transform .2s; }
-.item:hover .lore { opacity: 1; transform: none; }
+/* tooltip: lore + survival recipe. Above the block; historia.js flips it below when the sticky category bar is in
+   the way (.below) and shifts it sideways to stay in the window (--dx). Touch screens open it with a tap (.open). */
+.item .tip { position: absolute; z-index: 3; left: 50%; bottom: calc(100% + 6px); width: 230px; margin-left: -115px; translate: var(--dx, 0px) 0; padding: 10px 12px; background: var(--ink); color: rgba(251, 248, 242, .9); border: 1px solid rgba(200, 162, 76, .4); border-radius: var(--radius); box-shadow: 0 10px 24px rgba(23, 17, 12, .25); opacity: 0; pointer-events: none; transform: translateY(4px); transition: opacity .2s, transform .2s; }
+.item.below .tip { bottom: auto; top: calc(100% + 6px); transform: translateY(-4px); }
+@media (hover: hover) { .item:hover .tip { opacity: 1; transform: none; } }
+.item.open { z-index: 2; background: #fff; border-color: var(--line); }
+.item.open .tip { opacity: 1; transform: none; }
+.item .lore { display: block; font-size: .85rem; font-style: italic; line-height: 1.35; }
+.item .make { display: flex; align-items: center; justify-content: center; gap: 10px; text-align: left; }
+.item .lore + .make { margin-top: 9px; padding-top: 9px; border-top: 1px solid rgba(200, 162, 76, .25); }
+.item .make img { flex: none; width: 32px; height: 32px; margin: 0; }
+.item .mk-from { display: block; font: 600 .86rem/1.2 var(--body); color: var(--gold-hi); }
+.item .mk-via { display: block; font-size: .76rem; line-height: 1.25; color: rgba(251, 248, 242, .62); }
 .item .note { display: inline-block; margin-top: 5px; padding: 2px 6px; font: 500 .52rem/1.2 var(--display); font-style: normal; letter-spacing: .12em; text-transform: uppercase; color: var(--terracotta); border: 1px solid rgba(166, 84, 52, .35); border-radius: 3px; }
 .item[hidden] { display: none; }
 .cat-empty { text-align: center; color: var(--muted); font-style: italic; }
@@ -292,7 +303,6 @@ code { font: .85em ui-monospace, Consolas, monospace; background: rgba(64, 44, 2
   .cat-search, .cat-search input { width: 100%; max-width: none; }
   .cat-grid { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
   .item img { width: 76px; height: 76px; }
-  .item .lore { display: none; }
   .mob-grid { grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); }
   .mob img { width: 130px; height: 130px; }
   .ds-grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 10px; }

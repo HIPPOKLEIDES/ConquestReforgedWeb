@@ -72,6 +72,40 @@
   });
   applyCatalog();
 
+  // catalogue tooltips: above the block unless the sticky category bar (or the window top) is in the way, then
+  // below; shifted sideways to stay inside the window. Touch screens open them with a tap.
+  var grid = document.querySelector('.cat-grid'), bar = document.querySelector('.cat-tools');
+  var touch = matchMedia('(hover: none)'), openItem = null;
+  function placeTip(it) {
+    var tip = it.querySelector('.tip');
+    if (!tip) return;
+    it.classList.remove('below');
+    tip.style.removeProperty('--dx');
+    var r = it.getBoundingClientRect(), t = tip.getBoundingClientRect();
+    var limit = Math.max(bar ? bar.getBoundingClientRect().bottom : 0, 0);
+    if (r.top - 6 - t.height < limit + 4) it.classList.add('below');
+    var w = document.documentElement.clientWidth, pad = 8, dx = 0;
+    if (t.left < pad) dx = pad - t.left; else if (t.right > w - pad) dx = w - pad - t.right;
+    if (dx) tip.style.setProperty('--dx', Math.round(dx) + 'px');
+  }
+  function closeTip() { if (openItem) { openItem.classList.remove('open'); openItem = null; } }
+  grid.addEventListener('mouseover', function (e) {
+    var it = e.target.closest('.item');
+    if (it && !it.contains(e.relatedTarget)) placeTip(it);
+  });
+  grid.addEventListener('click', function (e) {
+    if (!touch.matches) return;
+    var it = e.target.closest('.item');
+    if (!it || !it.querySelector('.tip') || it === openItem) { closeTip(); return; }
+    closeTip();
+    openItem = it;
+    it.classList.add('open');
+    placeTip(it);
+  });
+  document.addEventListener('click', function (e) { if (openItem && !grid.contains(e.target)) closeTip(); });
+  addEventListener('scroll', closeTip, { passive: true });
+  [search].concat([].slice.call(tabs)).forEach(function (el) { el.addEventListener(el === search ? 'input' : 'click', closeTip); });
+
   // bestiary filters
   var mobBtns = document.querySelectorAll('.mob-filters button');
   mobBtns.forEach(function (b) {

@@ -4,7 +4,7 @@ const COPY = 'fs-copyclip-message="copied!" fs-copyclip-element="click" href="#"
 
 export function renderConquestItem(it, cfg) {
   const name = cfg.nameTag === 'div'
-    ? `<div class="heading-4-copy">${esc(it.name)}</div>`
+    ? `<a ${COPY} class="heading-4-copy">${esc(it.name)}</a>` // heads: the name copies too, like everywhere else
     : `<a ${COPY} class="heading-4-copy">${esc(it.name)}</a>`;
   let notes = '';
   if (cfg.notes === 'single') notes = it.note ? `<div class="text-block-11">${esc(it.note)}</div>` : '<div class="text-block-11"></div>';
