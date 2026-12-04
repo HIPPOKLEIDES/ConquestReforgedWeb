@@ -1054,8 +1054,10 @@ const wsUrls = [];
 })('');
 const sitemapUrls = [...new Set([...generated.filter((u) => !u.endsWith('.html')), ...wsUrls])];
 emitRaw('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${sitemapUrls.map((u) => `<url><loc>${site.url}${u === '/' ? '' : u}</loc></url>`).join('')}</urlset>`);
-// Old Webflow URLs that no longer exist as pages.
-emitRaw('_redirects', `/server-categories/* /serverslist/servers 301
+// Old Webflow URLs that no longer exist as pages, and short links (/historiarome).
+emitRaw('_redirects', `/historiarome /historia-rome 301
+/historiarome/ /historia-rome 301
+/server-categories/* /serverslist/servers 301
 /showcase-categories/* /showcases 301
 /guide-categories/* /guides 301
 /contact /team 301
