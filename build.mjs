@@ -841,6 +841,8 @@ function buildContests() {
   const cfg = site.contests || {};
   const hero = cfg.heroImage && exists(cfg.heroImage.slice(1)) ? cfg.heroImage : '';
   const ogDefault = site.url + (hero || site.logo);
+  // the sign-in cookie notice under every contest page (not on /privacy itself)
+  const foot = '<footer class="ct-foot"><p>Signing in with Discord sets one cookie, which keeps you signed in on this device for 30 days. No tracking or advertising cookies. <a href="/privacy">Privacy</a></p></footer>';
   const shell = ({ kind, title, description, canonical, heroInner, main, robots = '', scripts = ['contests.js'] }) => `<!doctype html>
 <html lang="en">
 <head>
@@ -870,6 +872,7 @@ ${ICON}
 </header>
 <div class="div-block-234"><main class="div-block-235 ct-col" id="main">
 ${main}
+${kind === 'privacy' ? '' : foot}
 <noscript><section class="bx-sec ct-narrow"><div class="ct-card"><p>The contest pages need JavaScript to show the entries and the voting.</p></div></section></noscript>
 </main></div>
 <div class="w-layout-blockcontainer container-3 w-container"><a href="https://x.com/conreforged" target="_blank" rel="noopener" class="socials w-inline-block"><img src="/assets/66f2db0cb85b91ce0b41c83b_X.webp" loading="lazy" alt="X"></a><a href="https://www.instagram.com/conquest_studios/" target="_blank" rel="noopener" class="socials w-inline-block"><img src="/assets/66f2db0ce40da138632ad1f3_instagram.webp" loading="lazy" alt="Instagram"></a><a href="https://t.co/bE0dNvNgWQ" target="_blank" rel="noopener" class="socials w-inline-block"><img src="/assets/66f2db0c5660057f1be44606_discord.webp" loading="lazy" alt="Discord"></a></div>
@@ -898,6 +901,16 @@ ${scripts.map((s) => `<script src="/assets/contests/${s}?v=${v(s === 'staff.js' 
     main: `<div class="ct-app" data-staff>${loading}</div>`,
     scripts: ['contests.js', 'staff.js'],
   }));
+  // /privacy: what the site, the contest sign-in and the community bot store (text in src/contests/privacy.html)
+  if (exists('contests', 'privacy.html')) {
+    const PRIVACY_UPDATED = '4 December 2026';
+    emit('/privacy', shell({
+      kind: 'privacy', title: esc(`Privacy | ${site.name}`), canonical: `${site.url}/privacy`,
+      description: esc('What conquestreforged.com and the Conquest Reforged community Discord bot store about you, and why.'),
+      heroInner: `<span class="ct-kicker">${esc(site.name)}</span><h1 class="ct-title ct-title-xl">Privacy</h1><p class="ct-lead">What this site and our community Discord bot store about you, and why. Last updated ${PRIVACY_UPDATED}.</p>`,
+      main: readText('contests', 'privacy.html').replace(/<!--[\s\S]*?-->\s*/g, ''),
+    }));
+  }
 }
 
 // /downloads: step picker (Minecraft version → modpack or mod → loader → launcher) with a "Your download" box,

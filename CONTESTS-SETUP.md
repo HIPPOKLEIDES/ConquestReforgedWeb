@@ -172,6 +172,18 @@ website with a key of its own (`CONTEST_BOT_KEY`), **not** with its bot token. D
 
 If `/submit` answers "aren't set up properly", the key in the bot and the `CONTEST_BOT_KEY` secret differ.
 
+Members can only use `/submit` where they have Discord's **Use Application Commands** permission. If it's off for
+@everyone server-wide, allow it on the contest channel (Edit Channel → Permissions → @everyone → Use Application
+Commands); threads and forum posts in that channel follow it.
+
+## Privacy page
+
+`/privacy` (text in `src/contests/privacy.html`, date in `build.mjs`) says what the site, the sign-in and the bot
+store. Every contest page links to it under a one-line note about the sign-in cookie. Keep it true when the
+contests or the bot start storing something new. Put `https://www.conquestreforged.com/privacy` in the Discord
+Developer Portal under the app's **General Information → Privacy Policy URL** (Discord asks apps that use its
+sign-in to have one).
+
 ---
 
 ## Running a contest

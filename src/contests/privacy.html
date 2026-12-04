@@ -1,0 +1,79 @@
+<!-- /privacy: the main column of the privacy page (build.mjs → buildContests wraps it in the contest page shell).
+     Keep it true to what the site and the bot actually do: worker/, src/contests/, Community Discord Bot/contest-entries.js.
+     Change the date in build.mjs (PRIVACY_UPDATED) when you change this. -->
+<section class="bx-sec ct-narrow ct-docs">
+
+<div class="ct-card ct-doc ct-doc-short">
+<h2>In short</h2>
+<ul>
+<li>No ads, no tracking, no analytics, and no cookies when you just read the site.</li>
+<li>We only store something about you if you <b>sign in with Discord</b> (to vote in a community contest) or send a contest entry with our Discord bot's <code>/submit</code>: your Discord ID and name, and what you do in the contest.</li>
+<li>We never get your email address, password, servers or messages.</li>
+<li>Ballots are private. Entries are public, and so are their artists' names (from when voting opens, or with the results in an anonymous contest).</li>
+<li>Ask us at any time what we have about you, or to delete it.</li>
+</ul>
+</div>
+
+<div class="ct-card ct-doc" id="who">
+<h2>Who we are</h2>
+<p>The Conquest Reforged team runs conquestreforged.com and the Conquest Reforged community Discord bot. For anything about your data, message a staff member on <a href="https://discord.gg/ZagrZvn" target="_blank" rel="noopener">our Discord server</a>.</p>
+</div>
+
+<div class="ct-card ct-doc" id="browsing">
+<h2>Reading the site</h2>
+<p>The site itself sets no cookies and runs no analytics while you browse it. It is hosted by Cloudflare, which handles your IP address and browser details to deliver the pages and to fend off attacks. Requests to the contest pages are logged for a few days so we can fix problems.</p>
+<p>Some news and info pages show YouTube videos (in YouTube's privacy-enhanced mode) or posts from X (Twitter). On those pages your browser also connects to YouTube or X, which have their own privacy policies; X may set its own cookies. A few older biome pages load a script from jsDelivr, a public code host.</p>
+</div>
+
+<div class="ct-card ct-doc" id="sign-in">
+<h2>Signing in with Discord</h2>
+<p>Signing in is optional: you only need it to vote in a contest (or, for staff, to run one). We ask Discord for the <b>identify</b> permission only, which gives us your Discord user ID, username, display name and avatar.</p>
+<p>We keep those for as long as you stay signed in: 30 days, or until you sign out. Two cookies are involved, both needed for signing in and readable only by our server:</p>
+<ul>
+<li><code>cr_session</code>: keeps you signed in on this device for 30 days. We store only a fingerprint of it, so even a copy of our database can't be used to sign in as you.</li>
+<li><code>cr_oauth</code>: lasts 10 minutes, only while you sign in, to make sure the sign-in really came from you.</li>
+</ul>
+<p>If you pick entries before signing in, your picks are kept in your browser (in this tab only) so they aren't lost while you sign in.</p>
+</div>
+
+<div class="ct-card ct-doc" id="voting">
+<h2>Voting</h2>
+<p>When you save a ballot we store your Discord ID and username, your three picks, and when you saved and last changed it. We use it to count the votes, to allow one ballot per Discord account, and to stop people ranking their own entry. A contest can require Discord accounts of a minimum age; that age comes from your Discord ID, which contains the date the account was made.</p>
+<p>Ballots are never shown publicly: the results show only each entry's points. Contest staff can download the ballots (Discord ID, username, account creation date and picks) to check for cheating, and use them for nothing else.</p>
+</div>
+
+<div class="ct-card ct-doc" id="entries">
+<h2>Entering a contest</h2>
+<p>Entries are added by contest staff, or by you with the bot's <code>/submit</code> command in the contest's Discord channel. For each entry we store the picture, its title, and the artist's name and Discord ID (with <code>/submit</code>: your Discord display name and ID). Pictures are re-saved before they are stored, which removes hidden information in the file such as the camera, the location or an author name. The bot's replies to <code>/submit</code> and <code>/withdraw</code> are visible only to you.</p>
+<p>Entries become public when voting opens: the picture, its title and the artists' names. In a contest marked anonymous, the title and artists stay hidden until voting closes. Results, with the entries and their artists, stay on the site afterwards. While entries are open you can replace yours with <code>/submit</code> or take it out with <code>/withdraw</code>; after that, ask the staff.</p>
+</div>
+
+<div class="ct-card ct-doc" id="why">
+<h2>Why we may use it</h2>
+<p>We use this data to run the contests you choose to take part in and to keep the vote fair, and the request logs to keep the site working and safe. In the terms of the EU and UK General Data Protection Regulation, that is our legitimate interest (Article 6(1)(f)). We don't sell or share your data, show ads, or build profiles.</p>
+</div>
+
+<div class="ct-card ct-doc" id="others">
+<h2>Who else handles it</h2>
+<ul>
+<li><b>Cloudflare</b> hosts the site, the contest database and the entry pictures for us, under its data processing terms. It may process data outside the EU and UK, under the EU–US Data Privacy Framework and standard contractual clauses. <a href="https://www.cloudflare.com/privacypolicy/" target="_blank" rel="noopener">Cloudflare's privacy policy</a>.</li>
+<li><b>Discord</b> handles the sign-in and runs the bot. What Discord itself does with your account is covered by <a href="https://discord.com/privacy" target="_blank" rel="noopener">Discord's privacy policy</a>.</li>
+</ul>
+</div>
+
+<div class="ct-card ct-doc" id="how-long">
+<h2>How long we keep it</h2>
+<ul>
+<li>Sign-in: 30 days, or until you sign out.</li>
+<li>Ballots and entries: as long as the contest is on the site, because the results stay online. Ask us and we'll remove yours.</li>
+<li>Request logs: a few days.</li>
+</ul>
+</div>
+
+<div class="ct-card ct-doc" id="rights">
+<h2>Your rights</h2>
+<p>You can ask us for a copy of the data we have about you, to correct it, to delete it, or to stop using it. Message a staff member on <a href="https://discord.gg/ZagrZvn" target="_blank" rel="noopener">our Discord server</a> and we'll answer within a month. If you live in the EU or UK and think we got something wrong, you can also complain to your country's data protection authority.</p>
+<p>You need to be old enough to have a Discord account to sign in or send an entry. We don't ask for your age or any other details.</p>
+</div>
+
+</section>

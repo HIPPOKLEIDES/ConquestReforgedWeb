@@ -343,7 +343,7 @@
     let msg, cls = '', action = null;
     if (!me.user) {
       msg = missing ? 'Pick your top 3, then sign in to save them.' : 'Sign in to save your ballot. Your picks are kept.';
-      action = signInButton('Sign in to vote');
+      action = [signInButton('Sign in to vote'), h('a', { class: 'ct-dock-priv', href: '/privacy#sign-in' }, 'Keeps you signed in for 30 days · Privacy')];
     } else if (S.data.canVote === false) {
       msg = S.data.cannotVoteReason || 'You can’t vote in this contest.'; cls = 'err';
     } else {
@@ -577,6 +577,7 @@
     try {
       if (body.classList.contains('ct-list')) await listPage(app);
       else if (body.classList.contains('ct-view')) await contestPage(app);
+      else if (!body.classList.contains('ct-staff')) heroDefault(); // e.g. /privacy
     } catch (e) {
       if (app) app.replaceChildren(errorBox(e.message));
     }

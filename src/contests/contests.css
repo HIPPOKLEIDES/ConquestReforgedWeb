@@ -210,6 +210,8 @@
 .ct-dock-act { flex: none; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; width: 210px; text-align: right; }
 .ct-dock-act .bx-btn, .ct-dock-act .ct-signin { white-space: nowrap; }
 .ct-dock-msg { margin: 0; font-size: .98rem; line-height: 1.25; color: #d9c7a6; }
+.ct-dock-priv { font-size: .8rem; color: var(--dim) !important; text-decoration: none; }
+.ct-dock-priv:hover { color: var(--gold-hi) !important; text-decoration: underline; }
 .ct-dock-msg.ok { color: #9ee29a; }
 .ct-dock-msg.err { color: #ffb4a0; }
 
@@ -385,6 +387,22 @@ body.ct-lock { overflow: hidden; }
 .ct-card p.ct-enter-when { text-align: center; font-size: 1.02rem; color: var(--dim); }
 .ct-enter-a { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 4px; }
 .ct-enter-a .bx-btn { justify-content: center; text-align: center; }
+
+/* ---------- /privacy and the sign-in note under the contest pages ---------- */
+.ct-docs { display: grid; gap: 22px; }
+.ct-doc { scroll-margin-top: 20px; }
+.ct-doc h2 { margin: 0 0 12px; font-size: 1.75rem; line-height: 1.15; font-weight: 400; color: var(--ink); }
+.ct-doc ul { margin: 0 0 12px; padding-left: 1.25em; }
+.ct-doc ul:last-child { margin-bottom: 0; }
+.ct-doc li { margin: 0 0 9px; padding-left: 4px; font-size: 1.12rem; line-height: 1.5; color: #e3d3b6; }
+.ct-doc li:last-child { margin-bottom: 0; }
+.ct-doc li::marker { color: var(--gold-hi); }
+.ct-doc b { font-weight: 400; color: #fff7e8; }
+.ct-doc code { padding: 1px 7px 0; border-radius: 4px; font: .88em/1.5 ui-monospace, SFMono-Regular, Consolas, monospace; color: #fff7e8; background: rgba(13, 9, 6, .55); box-shadow: inset 0 0 0 1px rgba(233, 166, 74, .3); white-space: nowrap; }
+.ct-doc-short { box-shadow: var(--frame-hot), inset 0 0 26px rgba(0, 0, 0, .55), 0 10px 26px rgba(30, 20, 10, .3); }
+.ct-foot { max-width: 860px; margin: 56px auto 0; padding: 0 16px; text-align: center; }
+.ct-foot p { margin: 0; font-size: .98rem; line-height: 1.5; color: #6d5843; }
+.ct-foot a { color: #8a4f12; }
 
 /* ---------- small screens ---------- */
 @media (max-width: 991px) {
