@@ -7,10 +7,6 @@
     {
       "mc": "26.1.2",
       "tier": "Footman"
-    },
-    {
-      "mc": "1.21.1",
-      "tier": "Footman"
     }
   ],
   "_optifine": "Versions that need OptiFine (everything before 1.19; from 1.19 on the mod is on Fabric and uses Continuity). Linked in the download box and the install steps, for the mod and for the CurseForge modpacks (OptiFine is not on CurseForge).",
@@ -50,6 +46,12 @@
       {
         "tag": "More animals",
         "text": "More animals"
+      }
+    ],
+    "1.21.1": [
+      {
+        "tag": "Basic survival",
+        "text": "Basic survival recipes, in the stonecutter"
       }
     ],
     "1.20.1": [

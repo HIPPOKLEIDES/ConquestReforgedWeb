@@ -1,5 +1,5 @@
 {
- "fetchedAt": "2026-11-20T20:08:41.877Z",
+ "fetchedAt": "2026-12-06T14:42:04.592Z",
  "projects": {
   "mod": {
    "id": "s93iojuG",
@@ -7,8 +7,8 @@
    "type": "mod",
    "title": "Conquest Reforged",
    "icon": "https://cdn.modrinth.com/data/s93iojuG/2da244aa76b8ff0be2a39c77d8eaea09fade5b55_96.webp",
-   "downloads": 1411815,
-   "updated": "2026-08-21T21:03:12.877872Z"
+   "downloads": 1424029,
+   "updated": "2026-12-04T22:30:29.388556Z"
   },
   "packFabric": {
    "id": "kTa7HfI5",
@@ -16,17 +16,17 @@
    "type": "modpack",
    "title": "Conquest Reforged Modpack (Fabric)",
    "icon": "https://cdn.modrinth.com/data/kTa7HfI5/2da244aa76b8ff0be2a39c77d8eaea09fade5b55_96.webp",
-   "downloads": 348579,
-   "updated": "2026-08-21T21:04:11.288575Z"
+   "downloads": 351614,
+   "updated": "2026-12-04T22:36:54.002363Z"
   },
   "packForge": {
    "id": "OyiBBwGD",
    "slug": "conquest-reforged-modpack-forge",
    "type": "modpack",
-   "title": "Conquest Reforged Modpack (Forge)",
+   "title": "Conquest Reforged Modpack (Forge/NeoForge)",
    "icon": "https://cdn.modrinth.com/data/OyiBBwGD/c3769442ff8d94178f2e4c921660c13dc0631002_96.webp",
-   "downloads": 82864,
-   "updated": "2026-08-21T21:19:20.252265Z"
+   "downloads": 83421,
+   "updated": "2026-12-04T22:37:26.686146Z"
   },
   "resourcePack": {
    "id": "td2vmZqO",
@@ -34,12 +34,85 @@
    "type": "resourcepack",
    "title": "Conquest Reforged Resource Pack",
    "icon": "https://cdn.modrinth.com/data/td2vmZqO/fd2fd2cfbb2438ff130e350fa2997d1c061099ab_96.webp",
-   "downloads": 169256,
+   "downloads": 170658,
    "updated": "2024-12-22T21:12:56.881336Z"
   }
  },
  "versions": {
   "mod": [
+   {
+    "id": "Pxjx5XLk",
+    "name": "Conquest Reforged 1.7.0",
+    "version": "1.7.0",
+    "type": "release",
+    "date": "2026-12-04T22:30:29.388556Z",
+    "mc": [
+     "1.21.1"
+    ],
+    "loaders": [
+     "neoforge"
+    ],
+    "files": [
+     {
+      "name": "ConquestReforged-neoforge-1.21.1-1.7.0.jar",
+      "size": 242912354,
+      "url": "https://cdn.modrinth.com/data/s93iojuG/versions/Pxjx5XLk/ConquestReforged-neoforge-1.21.1-1.7.0.jar",
+      "primary": true
+     }
+    ],
+    "deps": []
+   },
+   {
+    "id": "WdpT5thD",
+    "name": "Conquest Reforged 1.7.0",
+    "version": "1.7.0",
+    "type": "release",
+    "date": "2026-12-04T22:28:05.288092Z",
+    "mc": [
+     "1.21.1"
+    ],
+    "loaders": [
+     "fabric"
+    ],
+    "files": [
+     {
+      "name": "ConquestReforged-fabric-1.21.1-1.7.0.jar",
+      "size": 247051941,
+      "url": "https://cdn.modrinth.com/data/s93iojuG/versions/WdpT5thD/ConquestReforged-fabric-1.21.1-1.7.0.jar",
+      "primary": true
+     }
+    ],
+    "deps": [
+     {
+      "id": "djj6SN9J",
+      "type": "required"
+     },
+     {
+      "id": "3IuO68q1",
+      "type": "required"
+     },
+     {
+      "id": "YBz7DOs8",
+      "type": "required"
+     },
+     {
+      "id": "90wM2vXN",
+      "type": "required"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "required"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "required"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "required"
+     }
+    ]
+   },
    {
     "id": "dpfs1fNi",
     "name": "ConquestReforged-forge-1.20.1-1.7.0",
@@ -62,6 +135,10 @@
     ],
     "deps": [
      {
+      "id": "3IuO68q1",
+      "type": "required"
+     },
+     {
       "id": "BVzZfTc1",
       "type": "required"
      },
@@ -70,7 +147,7 @@
       "type": "required"
      },
      {
-      "id": "1IjD5062",
+      "id": "QEF20av3",
       "type": "required"
      },
      {
@@ -78,15 +155,11 @@
       "type": "required"
      },
      {
+      "id": "1IjD5062",
+      "type": "required"
+     },
+     {
       "id": "3qAYkBMB",
-      "type": "required"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "required"
-     },
-     {
-      "id": "3IuO68q1",
       "type": "required"
      }
     ]
@@ -113,6 +186,30 @@
     ],
     "deps": [
      {
+      "id": "PRN43VSY",
+      "type": "optional"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "required"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "required"
+     },
+     {
+      "id": "1IjD5062",
+      "type": "required"
+     },
+     {
+      "id": "90wM2vXN",
+      "type": "required"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "required"
+     },
+     {
       "id": "9s6osm5g",
       "type": "optional"
      },
@@ -126,30 +223,6 @@
      },
      {
       "id": "3IuO68q1",
-      "type": "required"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "required"
-     },
-     {
-      "id": "90wM2vXN",
-      "type": "required"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "required"
-     },
-     {
-      "id": "1IjD5062",
-      "type": "required"
-     },
-     {
-      "id": "PRN43VSY",
-      "type": "optional"
-     },
-     {
-      "id": "BVzZfTc1",
       "type": "required"
      }
     ]
@@ -267,18 +340,6 @@
     ],
     "deps": [
      {
-      "id": "3qAYkBMB",
-      "type": "optional"
-     },
-     {
-      "id": "9s6osm5g",
-      "type": "optional"
-     },
-     {
-      "id": "90wM2vXN",
-      "type": "optional"
-     },
-     {
       "id": "PRN43VSY",
       "type": "optional"
      },
@@ -287,7 +348,19 @@
       "type": "required"
      },
      {
+      "id": "3qAYkBMB",
+      "type": "optional"
+     },
+     {
       "id": "1IjD5062",
+      "type": "optional"
+     },
+     {
+      "id": "9s6osm5g",
+      "type": "optional"
+     },
+     {
+      "id": "90wM2vXN",
       "type": "optional"
      }
     ]
@@ -750,15 +823,7 @@
     ],
     "deps": [
      {
-      "id": "90wM2vXN",
-      "type": "optional"
-     },
-     {
       "id": "PRN43VSY",
-      "type": "optional"
-     },
-     {
-      "id": "1IjD5062",
       "type": "optional"
      },
      {
@@ -771,6 +836,14 @@
      },
      {
       "id": "9s6osm5g",
+      "type": "optional"
+     },
+     {
+      "id": "90wM2vXN",
+      "type": "optional"
+     },
+     {
+      "id": "1IjD5062",
       "type": "optional"
      }
     ]
@@ -823,6 +896,14 @@
       "type": "optional"
      },
      {
+      "id": "P7dR8mSH",
+      "type": "required"
+     },
+     {
+      "id": "PRN43VSY",
+      "type": "optional"
+     },
+     {
       "id": "9s6osm5g",
       "type": "optional"
      },
@@ -832,14 +913,6 @@
      },
      {
       "id": "1IjD5062",
-      "type": "optional"
-     },
-     {
-      "id": "P7dR8mSH",
-      "type": "required"
-     },
-     {
-      "id": "PRN43VSY",
       "type": "optional"
      }
     ]
@@ -888,10 +961,6 @@
     ],
     "deps": [
      {
-      "id": "3qAYkBMB",
-      "type": "optional"
-     },
-     {
       "id": "90wM2vXN",
       "type": "optional"
      },
@@ -904,11 +973,15 @@
       "type": "optional"
      },
      {
-      "id": "PRN43VSY",
+      "id": "9s6osm5g",
       "type": "optional"
      },
      {
-      "id": "9s6osm5g",
+      "id": "3qAYkBMB",
+      "type": "optional"
+     },
+     {
+      "id": "PRN43VSY",
       "type": "optional"
      }
     ]
@@ -957,10 +1030,6 @@
     ],
     "deps": [
      {
-      "id": "1IjD5062",
-      "type": "optional"
-     },
-     {
       "id": "90wM2vXN",
       "type": "optional"
      },
@@ -978,6 +1047,10 @@
      },
      {
       "id": "3qAYkBMB",
+      "type": "optional"
+     },
+     {
+      "id": "1IjD5062",
       "type": "optional"
      }
     ]
@@ -1164,10 +1237,6 @@
     ],
     "deps": [
      {
-      "id": "9s6osm5g",
-      "type": "optional"
-     },
-     {
       "id": "PRN43VSY",
       "type": "optional"
      },
@@ -1176,16 +1245,20 @@
       "type": "optional"
      },
      {
-      "id": "P7dR8mSH",
-      "type": "required"
-     },
-     {
       "id": "90wM2vXN",
       "type": "optional"
      },
      {
       "id": "3qAYkBMB",
       "type": "optional"
+     },
+     {
+      "id": "9s6osm5g",
+      "type": "optional"
+     },
+     {
+      "id": "P7dR8mSH",
+      "type": "required"
      }
     ]
    },
@@ -1310,6 +1383,10 @@
       "type": "optional"
      },
      {
+      "id": "90wM2vXN",
+      "type": "optional"
+     },
+     {
       "id": "3qAYkBMB",
       "type": "optional"
      },
@@ -1319,10 +1396,6 @@
      },
      {
       "id": "9s6osm5g",
-      "type": "optional"
-     },
-     {
-      "id": "90wM2vXN",
       "type": "optional"
      }
     ]
@@ -1371,11 +1444,11 @@
     ],
     "deps": [
      {
-      "id": "90wM2vXN",
+      "id": "PRN43VSY",
       "type": "optional"
      },
      {
-      "id": "PRN43VSY",
+      "id": "90wM2vXN",
       "type": "optional"
      },
      {
@@ -1517,11 +1590,11 @@
       "type": "optional"
      },
      {
-      "id": "1IjD5062",
+      "id": "9s6osm5g",
       "type": "optional"
      },
      {
-      "id": "9s6osm5g",
+      "id": "1IjD5062",
       "type": "optional"
      },
      {
@@ -1594,10 +1667,6 @@
       "type": "optional"
      },
      {
-      "id": "YBz7DOs8",
-      "type": "optional"
-     },
-     {
       "id": "9s6osm5g",
       "type": "optional"
      },
@@ -1606,12 +1675,16 @@
       "type": "optional"
      },
      {
-      "id": "P7dR8mSH",
-      "type": "required"
-     },
-     {
       "id": "90wM2vXN",
       "type": "optional"
+     },
+     {
+      "id": "YBz7DOs8",
+      "type": "optional"
+     },
+     {
+      "id": "P7dR8mSH",
+      "type": "required"
      }
     ]
    },
@@ -1663,15 +1736,7 @@
       "type": "optional"
      },
      {
-      "id": "90wM2vXN",
-      "type": "optional"
-     },
-     {
       "id": "3qAYkBMB",
-      "type": "optional"
-     },
-     {
-      "id": "1IjD5062",
       "type": "optional"
      },
      {
@@ -1684,6 +1749,14 @@
      },
      {
       "id": "YBz7DOs8",
+      "type": "optional"
+     },
+     {
+      "id": "90wM2vXN",
+      "type": "optional"
+     },
+     {
+      "id": "1IjD5062",
       "type": "optional"
      }
     ]
@@ -1710,10 +1783,6 @@
     ],
     "deps": [
      {
-      "id": "3qAYkBMB",
-      "type": "optional"
-     },
-     {
       "id": "PRN43VSY",
       "type": "optional"
      },
@@ -1722,7 +1791,15 @@
       "type": "required"
      },
      {
-      "id": "90wM2vXN",
+      "id": "YBz7DOs8",
+      "type": "optional"
+     },
+     {
+      "id": "9s6osm5g",
+      "type": "optional"
+     },
+     {
+      "id": "3qAYkBMB",
       "type": "optional"
      },
      {
@@ -1730,11 +1807,7 @@
       "type": "optional"
      },
      {
-      "id": "YBz7DOs8",
-      "type": "optional"
-     },
-     {
-      "id": "9s6osm5g",
+      "id": "90wM2vXN",
       "type": "optional"
      }
     ]
@@ -1761,6 +1834,14 @@
     ],
     "deps": [
      {
+      "id": "3qAYkBMB",
+      "type": "optional"
+     },
+     {
+      "id": "YBz7DOs8",
+      "type": "optional"
+     },
+     {
       "id": "9s6osm5g",
       "type": "optional"
      },
@@ -1779,14 +1860,6 @@
      {
       "id": "P7dR8mSH",
       "type": "required"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "optional"
-     },
-     {
-      "id": "YBz7DOs8",
-      "type": "optional"
      }
     ]
    },
@@ -2166,15 +2239,15 @@
       "type": "required"
      },
      {
-      "id": "1IjD5062",
-      "type": "required"
-     },
-     {
       "id": "9s6osm5g",
       "type": "required"
      },
      {
       "id": "P7dR8mSH",
+      "type": "required"
+     },
+     {
+      "id": "1IjD5062",
       "type": "required"
      },
      {
@@ -2300,6 +2373,129 @@
   ],
   "packFabric": [
    {
+    "id": "zn6KpcS7",
+    "name": "Conquest Reforged Modpack (Fabric) 1.7.0",
+    "version": "1.7.0",
+    "type": "release",
+    "date": "2026-12-04T22:36:54.002363Z",
+    "mc": [
+     "1.21.1"
+    ],
+    "loaders": [
+     "fabric"
+    ],
+    "files": [
+     {
+      "name": "ConquestReforged-fabric-1.21.1-1.7.0.mrpack",
+      "size": 2233695,
+      "url": "https://cdn.modrinth.com/data/kTa7HfI5/versions/zn6KpcS7/ConquestReforged-fabric-1.21.1-1.7.0.mrpack",
+      "primary": true
+     }
+    ],
+    "deps": [
+     {
+      "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "AANobbMI",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "8shC1gFX",
+      "type": "embedded"
+     },
+     {
+      "id": "gvQqBUqZ",
+      "type": "embedded"
+     },
+     {
+      "id": "mOgUt4GM",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "PRN43VSY",
+      "type": "embedded"
+     },
+     {
+      "id": "5ZwdcRci",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "uXXizFIs",
+      "type": "embedded"
+     },
+     {
+      "id": "eXts2L7r",
+      "type": "embedded"
+     },
+     {
+      "id": "90wM2vXN",
+      "type": "embedded"
+     },
+     {
+      "id": "codAaoxh",
+      "type": "embedded"
+     },
+     {
+      "id": "fYcVkuT5",
+      "type": "embedded"
+     },
+     {
+      "id": "P7dR8mSH",
+      "type": "embedded"
+     },
+     {
+      "id": "7zlUOZvb",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "YL57xq9U",
+      "type": "embedded"
+     },
+     {
+      "id": "3IuO68q1",
+      "type": "embedded"
+     },
+     {
+      "id": "WwbubTsV",
+      "type": "embedded"
+     },
+     {
+      "id": "Bh37bMuy",
+      "type": "embedded"
+     },
+     {
+      "id": "djj6SN9J",
+      "type": "embedded"
+     }
+    ]
+   },
+   {
     "id": "iimZwKOM",
     "name": "CR-Modpack-fabric-1.20.1-1.7.0",
     "version": "1.7.0",
@@ -2321,47 +2517,7 @@
     ],
     "deps": [
      {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "5ZwdcRci",
-      "type": "embedded"
-     },
-     {
-      "id": "gvQqBUqZ",
-      "type": "embedded"
-     },
-     {
-      "id": "9s6osm5g",
-      "type": "embedded"
-     },
-     {
-      "id": "uCdwusMi",
-      "type": "embedded"
-     },
-     {
-      "id": "mOgUt4GM",
-      "type": "embedded"
-     },
-     {
       "id": "uXXizFIs",
-      "type": "embedded"
-     },
-     {
-      "id": "PRN43VSY",
-      "type": "embedded"
-     },
-     {
-      "id": "nfn13YXA",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "NRjRiSSD",
       "type": "embedded"
      },
      {
@@ -2369,19 +2525,27 @@
       "type": "embedded"
      },
      {
-      "id": "3IuO68q1",
+      "id": "H8CaAYZC",
       "type": "embedded"
      },
      {
-      "id": "NNAgCjsB",
+      "id": "Bh37bMuy",
       "type": "embedded"
      },
      {
-      "id": "lhGA9TYQ",
+      "id": "WwbubTsV",
       "type": "embedded"
      },
      {
-      "id": "90wM2vXN",
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "gvQqBUqZ",
+      "type": "embedded"
+     },
+     {
+      "id": "uCdwusMi",
       "type": "embedded"
      },
      {
@@ -2393,23 +2557,7 @@
       "type": "embedded"
      },
      {
-      "id": "P7dR8mSH",
-      "type": "embedded"
-     },
-     {
-      "id": "YBz7DOs8",
-      "type": "embedded"
-     },
-     {
-      "id": "iG6ZHsUV",
-      "type": "embedded"
-     },
-     {
-      "id": "AANobbMI",
-      "type": "embedded"
-     },
-     {
-      "id": "Orvt0mRa",
+      "id": "mOgUt4GM",
       "type": "embedded"
      },
      {
@@ -2417,7 +2565,63 @@
       "type": "embedded"
      },
      {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "NRjRiSSD",
+      "type": "embedded"
+     },
+     {
+      "id": "AANobbMI",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "lhGA9TYQ",
+      "type": "embedded"
+     },
+     {
+      "id": "PRN43VSY",
+      "type": "embedded"
+     },
+     {
+      "id": "P7dR8mSH",
+      "type": "embedded"
+     },
+     {
+      "id": "3IuO68q1",
+      "type": "embedded"
+     },
+     {
+      "id": "iG6ZHsUV",
+      "type": "embedded"
+     },
+     {
       "id": "otVJckYQ",
+      "type": "embedded"
+     },
+     {
+      "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "90wM2vXN",
+      "type": "embedded"
+     },
+     {
+      "id": "YBz7DOs8",
+      "type": "embedded"
+     },
+     {
+      "id": "Orvt0mRa",
       "type": "embedded"
      },
      {
@@ -2425,19 +2629,11 @@
       "type": "embedded"
      },
      {
-      "id": "Bh37bMuy",
+      "id": "5ZwdcRci",
       "type": "embedded"
      },
      {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "H8CaAYZC",
-      "type": "embedded"
-     },
-     {
-      "id": "WwbubTsV",
+      "id": "nfn13YXA",
       "type": "embedded"
      }
     ]
@@ -3600,79 +3796,7 @@
     ],
     "deps": [
      {
-      "id": "YL57xq9U",
-      "type": "embedded"
-     },
-     {
-      "id": "gvQqBUqZ",
-      "type": "embedded"
-     },
-     {
-      "id": "YBz7DOs8",
-      "type": "embedded"
-     },
-     {
-      "id": "Xs0XTOVv",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
       "id": "9s6osm5g",
-      "type": "embedded"
-     },
-     {
-      "id": "H8CaAYZC",
-      "type": "embedded"
-     },
-     {
-      "id": "uXXizFIs",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "PRN43VSY",
-      "type": "embedded"
-     },
-     {
-      "id": "90wM2vXN",
-      "type": "embedded"
-     },
-     {
-      "id": "P7dR8mSH",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "NRjRiSSD",
-      "type": "embedded"
-     },
-     {
-      "id": "nfn13YXA",
-      "type": "embedded"
-     },
-     {
-      "id": "5ZwdcRci",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "uCdwusMi",
       "type": "embedded"
      },
      {
@@ -3680,15 +3804,35 @@
       "type": "embedded"
      },
      {
-      "id": "WwbubTsV",
+      "id": "uCdwusMi",
       "type": "embedded"
      },
      {
-      "id": "8shC1gFX",
+      "id": "lhGA9TYQ",
+      "type": "embedded"
+     },
+     {
+      "id": "YL57xq9U",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "iG6ZHsUV",
       "type": "embedded"
      },
      {
       "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "uXXizFIs",
+      "type": "embedded"
+     },
+     {
+      "id": "90wM2vXN",
       "type": "embedded"
      },
      {
@@ -3700,7 +3844,23 @@
       "type": "embedded"
      },
      {
-      "id": "iG6ZHsUV",
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "Xs0XTOVv",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "5ZwdcRci",
+      "type": "embedded"
+     },
+     {
+      "id": "8shC1gFX",
       "type": "embedded"
      },
      {
@@ -3712,7 +3872,43 @@
       "type": "embedded"
      },
      {
-      "id": "lhGA9TYQ",
+      "id": "WwbubTsV",
+      "type": "embedded"
+     },
+     {
+      "id": "nfn13YXA",
+      "type": "embedded"
+     },
+     {
+      "id": "YBz7DOs8",
+      "type": "embedded"
+     },
+     {
+      "id": "P7dR8mSH",
+      "type": "embedded"
+     },
+     {
+      "id": "PRN43VSY",
+      "type": "embedded"
+     },
+     {
+      "id": "NRjRiSSD",
+      "type": "embedded"
+     },
+     {
+      "id": "gvQqBUqZ",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "H8CaAYZC",
       "type": "embedded"
      }
     ]
@@ -7483,43 +7679,7 @@
     ],
     "deps": [
      {
-      "id": "u6dRKJwZ",
-      "type": "embedded"
-     },
-     {
-      "id": "PRN43VSY",
-      "type": "embedded"
-     },
-     {
-      "id": "td2vmZqO",
-      "type": "embedded"
-     },
-     {
-      "id": "NRjRiSSD",
-      "type": "embedded"
-     },
-     {
-      "id": "kCpssoSb",
-      "type": "embedded"
-     },
-     {
-      "id": "iG6ZHsUV",
-      "type": "embedded"
-     },
-     {
       "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "hvFnDODi",
-      "type": "embedded"
-     },
-     {
-      "id": "ohNO6lps",
-      "type": "embedded"
-     },
-     {
-      "id": "Orvt0mRa",
       "type": "embedded"
      },
      {
@@ -7527,43 +7687,15 @@
       "type": "embedded"
      },
      {
-      "id": "JuksLGBQ",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
       "id": "90wM2vXN",
       "type": "embedded"
      },
      {
-      "id": "PtjYWJkn",
-      "type": "embedded"
-     },
-     {
       "id": "td2vmZqO",
-      "type": "embedded"
-     },
-     {
-      "id": "td2vmZqO",
-      "type": "embedded"
-     },
-     {
-      "id": "WwbubTsV",
-      "type": "embedded"
-     },
-     {
-      "id": "FWumhS4T",
       "type": "embedded"
      },
      {
       "id": "5ZwdcRci",
-      "type": "embedded"
-     },
-     {
-      "id": "otVJckYQ",
       "type": "embedded"
      },
      {
@@ -7575,39 +7707,7 @@
       "type": "embedded"
      },
      {
-      "id": "gvQqBUqZ",
-      "type": "embedded"
-     },
-     {
-      "id": "Bh37bMuy",
-      "type": "embedded"
-     },
-     {
-      "id": "Ha28R6CL",
-      "type": "embedded"
-     },
-     {
-      "id": "1IjD5062",
-      "type": "embedded"
-     },
-     {
-      "id": "AANobbMI",
-      "type": "embedded"
-     },
-     {
-      "id": "uLbm7CG6",
-      "type": "embedded"
-     },
-     {
-      "id": "V4IQxkZC",
-      "type": "embedded"
-     },
-     {
       "id": "P7dR8mSH",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
       "type": "embedded"
      },
      {
@@ -7619,7 +7719,103 @@
       "type": "embedded"
      },
      {
+      "id": "PRN43VSY",
+      "type": "embedded"
+     },
+     {
+      "id": "Orvt0mRa",
+      "type": "embedded"
+     },
+     {
+      "id": "FWumhS4T",
+      "type": "embedded"
+     },
+     {
+      "id": "otVJckYQ",
+      "type": "embedded"
+     },
+     {
+      "id": "Ha28R6CL",
+      "type": "embedded"
+     },
+     {
+      "id": "1IjD5062",
+      "type": "embedded"
+     },
+     {
+      "id": "V4IQxkZC",
+      "type": "embedded"
+     },
+     {
+      "id": "u6dRKJwZ",
+      "type": "embedded"
+     },
+     {
+      "id": "td2vmZqO",
+      "type": "embedded"
+     },
+     {
+      "id": "iG6ZHsUV",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "PtjYWJkn",
+      "type": "embedded"
+     },
+     {
+      "id": "gvQqBUqZ",
+      "type": "embedded"
+     },
+     {
+      "id": "Bh37bMuy",
+      "type": "embedded"
+     },
+     {
+      "id": "AANobbMI",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
       "id": "YBz7DOs8",
+      "type": "embedded"
+     },
+     {
+      "id": "NRjRiSSD",
+      "type": "embedded"
+     },
+     {
+      "id": "kCpssoSb",
+      "type": "embedded"
+     },
+     {
+      "id": "hvFnDODi",
+      "type": "embedded"
+     },
+     {
+      "id": "ohNO6lps",
+      "type": "embedded"
+     },
+     {
+      "id": "JuksLGBQ",
+      "type": "embedded"
+     },
+     {
+      "id": "td2vmZqO",
+      "type": "embedded"
+     },
+     {
+      "id": "WwbubTsV",
+      "type": "embedded"
+     },
+     {
+      "id": "uLbm7CG6",
       "type": "embedded"
      }
     ]
@@ -7960,6 +8156,26 @@
     ],
     "deps": [
      {
+      "id": "YBz7DOs8",
+      "type": "embedded"
+     },
+     {
+      "id": "uXXizFIs",
+      "type": "embedded"
+     },
+     {
+      "id": "PRN43VSY",
+      "type": "embedded"
+     },
+     {
+      "id": "ohNO6lps",
+      "type": "embedded"
+     },
+     {
+      "id": "NRjRiSSD",
+      "type": "embedded"
+     },
+     {
       "id": "H8CaAYZC",
       "type": "embedded"
      },
@@ -7968,67 +8184,7 @@
       "type": "embedded"
      },
      {
-      "id": "5ZwdcRci",
-      "type": "embedded"
-     },
-     {
-      "id": "YL57xq9U",
-      "type": "embedded"
-     },
-     {
-      "id": "gvQqBUqZ",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "Ha28R6CL",
-      "type": "embedded"
-     },
-     {
-      "id": "1IjD5062",
-      "type": "embedded"
-     },
-     {
-      "id": "YBz7DOs8",
-      "type": "embedded"
-     },
-     {
-      "id": "NRjRiSSD",
-      "type": "embedded"
-     },
-     {
       "id": "mOgUt4GM",
-      "type": "embedded"
-     },
-     {
-      "id": "td2vmZqO",
-      "type": "embedded"
-     },
-     {
-      "id": "JuksLGBQ",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "V4IQxkZC",
-      "type": "embedded"
-     },
-     {
-      "id": "WwbubTsV",
-      "type": "embedded"
-     },
-     {
-      "id": "P7dR8mSH",
-      "type": "embedded"
-     },
-     {
-      "id": "uXXizFIs",
       "type": "embedded"
      },
      {
@@ -8048,11 +8204,51 @@
       "type": "embedded"
      },
      {
+      "id": "td2vmZqO",
+      "type": "embedded"
+     },
+     {
+      "id": "5ZwdcRci",
+      "type": "embedded"
+     },
+     {
       "id": "NNAgCjsB",
       "type": "embedded"
      },
      {
+      "id": "JuksLGBQ",
+      "type": "embedded"
+     },
+     {
+      "id": "Bh37bMuy",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "V4IQxkZC",
+      "type": "embedded"
+     },
+     {
+      "id": "otVJckYQ",
+      "type": "embedded"
+     },
+     {
       "id": "uLbm7CG6",
+      "type": "embedded"
+     },
+     {
+      "id": "YL57xq9U",
+      "type": "embedded"
+     },
+     {
+      "id": "WwbubTsV",
+      "type": "embedded"
+     },
+     {
+      "id": "gvQqBUqZ",
       "type": "embedded"
      },
      {
@@ -8064,33 +8260,116 @@
       "type": "embedded"
      },
      {
-      "id": "PRN43VSY",
-      "type": "embedded"
-     },
-     {
-      "id": "ohNO6lps",
-      "type": "embedded"
-     },
-     {
-      "id": "Bh37bMuy",
-      "type": "embedded"
-     },
-     {
-      "id": "otVJckYQ",
-      "type": "embedded"
-     },
-     {
       "id": "AANobbMI",
       "type": "embedded"
      },
      {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "P7dR8mSH",
+      "type": "embedded"
+     },
+     {
       "id": "iG6ZHsUV",
+      "type": "embedded"
+     },
+     {
+      "id": "Ha28R6CL",
+      "type": "embedded"
+     },
+     {
+      "id": "1IjD5062",
       "type": "embedded"
      }
     ]
    }
   ],
   "packForge": [
+   {
+    "id": "lFqrIvrL",
+    "name": "Conquest Reforged Modpack (Forge) 1.7.0",
+    "version": "1.7.0",
+    "type": "release",
+    "date": "2026-12-04T22:37:26.686146Z",
+    "mc": [
+     "1.21.1"
+    ],
+    "loaders": [
+     "neoforge"
+    ],
+    "files": [
+     {
+      "name": "ConquestReforged-neoforge-1.21.1-1.7.0.mrpack",
+      "size": 2229898,
+      "url": "https://cdn.modrinth.com/data/OyiBBwGD/versions/lFqrIvrL/ConquestReforged-neoforge-1.21.1-1.7.0.mrpack",
+      "primary": true
+     }
+    ],
+    "deps": [
+     {
+      "id": "Aqlf1Shp",
+      "type": "embedded"
+     },
+     {
+      "id": "fYcVkuT5",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "ndV543Q3",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
+      "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
+      "id": "7zlUOZvb",
+      "type": "embedded"
+     },
+     {
+      "id": "djj6SN9J",
+      "type": "embedded"
+     },
+     {
+      "id": "3IuO68q1",
+      "type": "embedded"
+     },
+     {
+      "id": "90wM2vXN",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "codAaoxh",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     }
+    ]
+   },
    {
     "id": "wYXufAZi",
     "name": "CR-Modpack-forge-1.20.1-1.7.0",
@@ -8113,39 +8392,7 @@
     ],
     "deps": [
      {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "nfn13YXA",
-      "type": "embedded"
-     },
-     {
       "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
       "type": "embedded"
      },
      {
@@ -8157,23 +8404,7 @@
       "type": "embedded"
      },
      {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "9s6osm5g",
-      "type": "embedded"
-     },
-     {
-      "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "lhGA9TYQ",
-      "type": "embedded"
-     },
-     {
-      "id": "GchcoXML",
+      "id": "s93iojuG",
       "type": "embedded"
      },
      {
@@ -8181,7 +8412,55 @@
       "type": "embedded"
      },
      {
+      "id": "lhGA9TYQ",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
       "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "nfn13YXA",
+      "type": "embedded"
+     },
+     {
+      "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
+      "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
+      "id": "Aqlf1Shp",
       "type": "embedded"
      }
     ]
@@ -8208,35 +8487,11 @@
     ],
     "deps": [
      {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "3IuO68q1",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
       "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
       "type": "embedded"
      },
      {
@@ -8252,7 +8507,19 @@
       "type": "embedded"
      },
      {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
       "id": "nfn13YXA",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
       "type": "embedded"
      },
      {
@@ -8261,6 +8528,14 @@
      },
      {
       "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "3IuO68q1",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
       "type": "embedded"
      },
      {
@@ -8273,6 +8548,10 @@
      },
      {
       "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
       "type": "embedded"
      },
      {
@@ -8307,7 +8586,15 @@
       "type": "embedded"
      },
      {
+      "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
       "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
       "type": "embedded"
      },
      {
@@ -8319,11 +8606,23 @@
       "type": "embedded"
      },
      {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
       "id": "QEF20av3",
       "type": "embedded"
      },
      {
       "id": "nfn13YXA",
+      "type": "embedded"
+     },
+     {
+      "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
       "type": "embedded"
      },
      {
@@ -8339,31 +8638,11 @@
       "type": "embedded"
      },
      {
-      "id": "GchcoXML",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "9s6osm5g",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
       "id": "Aqlf1Shp",
+      "type": "embedded"
+     },
+     {
+      "id": "GchcoXML",
       "type": "embedded"
      },
      {
@@ -8398,7 +8677,23 @@
     ],
     "deps": [
      {
+      "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
       "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
       "type": "embedded"
      },
      {
@@ -8411,6 +8706,10 @@
      },
      {
       "id": "Aqlf1Shp",
+      "type": "embedded"
+     },
+     {
+      "id": "3IuO68q1",
       "type": "embedded"
      },
      {
@@ -8430,39 +8729,19 @@
       "type": "embedded"
      },
      {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "9s6osm5g",
-      "type": "embedded"
-     },
-     {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "3IuO68q1",
-      "type": "embedded"
-     },
-     {
       "id": "lhGA9TYQ",
       "type": "embedded"
      },
      {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
       "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "qthuEuVy",
       "type": "embedded"
      },
      {
@@ -8493,7 +8772,15 @@
     ],
     "deps": [
      {
+      "id": "3IuO68q1",
+      "type": "embedded"
+     },
+     {
       "id": "nfn13YXA",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
       "type": "embedded"
      },
      {
@@ -8501,7 +8788,15 @@
       "type": "embedded"
      },
      {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
       "id": "lhGA9TYQ",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
       "type": "embedded"
      },
      {
@@ -8513,7 +8808,15 @@
       "type": "embedded"
      },
      {
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
       "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
       "type": "embedded"
      },
      {
@@ -8529,39 +8832,15 @@
       "type": "embedded"
      },
      {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "3IuO68q1",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
       "id": "QEF20av3",
       "type": "embedded"
      },
      {
       "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
       "type": "embedded"
      }
     ]
@@ -8592,7 +8871,15 @@
       "type": "embedded"
      },
      {
+      "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
       "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "Aqlf1Shp",
       "type": "embedded"
      },
      {
@@ -8604,34 +8891,6 @@
       "type": "embedded"
      },
      {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
       "id": "2gvRmQXx",
       "type": "embedded"
      },
@@ -8640,7 +8899,15 @@
       "type": "embedded"
      },
      {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
       "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
       "type": "embedded"
      },
      {
@@ -8656,7 +8923,19 @@
       "type": "embedded"
      },
      {
+      "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
       "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
       "type": "embedded"
      }
     ]
@@ -8691,34 +8970,6 @@
       "type": "embedded"
      },
      {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "nfn13YXA",
-      "type": "embedded"
-     },
-     {
-      "id": "GchcoXML",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
       "id": "4I1XuqiY",
       "type": "embedded"
      },
@@ -8727,7 +8978,15 @@
       "type": "embedded"
      },
      {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
       "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
       "type": "embedded"
      },
      {
@@ -8735,7 +8994,19 @@
       "type": "embedded"
      },
      {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
       "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
+      "id": "nfn13YXA",
+      "type": "embedded"
+     },
+     {
+      "id": "GchcoXML",
       "type": "embedded"
      },
      {
@@ -8752,6 +9023,14 @@
      },
      {
       "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
       "type": "embedded"
      }
     ]
@@ -8778,38 +9057,6 @@
     ],
     "deps": [
      {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "GchcoXML",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "lhGA9TYQ",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
       "id": "s93iojuG",
       "type": "embedded"
      },
@@ -8822,7 +9069,19 @@
       "type": "embedded"
      },
      {
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
       "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
       "type": "embedded"
      },
      {
@@ -8830,11 +9089,31 @@
       "type": "embedded"
      },
      {
+      "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
       "id": "sk9rgfiA",
       "type": "embedded"
      },
      {
+      "id": "lhGA9TYQ",
+      "type": "embedded"
+     },
+     {
       "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
       "type": "embedded"
      },
      {
@@ -8873,31 +9152,23 @@
       "type": "embedded"
      },
      {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
       "id": "Aqlf1Shp",
       "type": "embedded"
      },
      {
-      "id": "3qAYkBMB",
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
       "type": "embedded"
      },
      {
@@ -8913,19 +9184,23 @@
       "type": "embedded"
      },
      {
-      "id": "nfn13YXA",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
+      "id": "4I1XuqiY",
       "type": "embedded"
      },
      {
       "id": "lhGA9TYQ",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "nfn13YXA",
       "type": "embedded"
      },
      {
@@ -8934,6 +9209,10 @@
      },
      {
       "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
       "type": "embedded"
      }
     ]
@@ -8960,23 +9239,11 @@
     ],
     "deps": [
      {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
       "id": "nfn13YXA",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
       "type": "embedded"
      },
      {
@@ -8996,6 +9263,18 @@
       "type": "embedded"
      },
      {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
       "id": "u58R1TMW",
       "type": "embedded"
      },
@@ -9004,27 +9283,27 @@
       "type": "embedded"
      },
      {
-      "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
       "id": "s93iojuG",
       "type": "embedded"
      },
      {
       "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "sk9rgfiA",
       "type": "embedded"
      }
     ]
@@ -9051,7 +9330,19 @@
     ],
     "deps": [
      {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
       "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "nfn13YXA",
       "type": "embedded"
      },
      {
@@ -9059,11 +9350,27 @@
       "type": "embedded"
      },
      {
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
       "id": "1eAoo2KR",
       "type": "embedded"
      },
      {
+      "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
       "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "Aqlf1Shp",
       "type": "embedded"
      },
      {
@@ -9088,34 +9395,6 @@
      },
      {
       "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "nfn13YXA",
-      "type": "embedded"
-     },
-     {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
       "type": "embedded"
      }
     ]
@@ -9150,7 +9429,27 @@
       "type": "embedded"
      },
      {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
       "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
       "type": "embedded"
      },
      {
@@ -9159,6 +9458,10 @@
      },
      {
       "id": "nfn13YXA",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
       "type": "embedded"
      },
      {
@@ -9178,35 +9481,11 @@
       "type": "embedded"
      },
      {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
       "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "Aqlf1Shp",
       "type": "embedded"
      }
     ]
@@ -9233,6 +9512,10 @@
     ],
     "deps": [
      {
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
       "id": "QEF20av3",
       "type": "embedded"
      },
@@ -9241,35 +9524,11 @@
       "type": "embedded"
      },
      {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "9s6osm5g",
-      "type": "embedded"
-     },
-     {
-      "id": "lhGA9TYQ",
-      "type": "embedded"
-     },
-     {
-      "id": "GchcoXML",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
       "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
       "type": "embedded"
      },
      {
@@ -9281,11 +9540,27 @@
       "type": "embedded"
      },
      {
+      "id": "9s6osm5g",
+      "type": "embedded"
+     },
+     {
       "id": "3qAYkBMB",
       "type": "embedded"
      },
      {
+      "id": "lhGA9TYQ",
+      "type": "embedded"
+     },
+     {
       "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
       "type": "embedded"
      },
      {
@@ -9298,6 +9573,10 @@
      },
      {
       "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "sk9rgfiA",
       "type": "embedded"
      }
     ]
@@ -9324,7 +9603,35 @@
     ],
     "deps": [
      {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "u6dRKJwZ",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
       "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "Aqlf1Shp",
       "type": "embedded"
      },
      {
@@ -9336,23 +9643,7 @@
       "type": "embedded"
      },
      {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
       "id": "GchcoXML",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
       "type": "embedded"
      },
      {
@@ -9360,19 +9651,7 @@
       "type": "embedded"
      },
      {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "u6dRKJwZ",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
+      "id": "oY2B1pjg",
       "type": "embedded"
      },
      {
@@ -9380,7 +9659,7 @@
       "type": "embedded"
      },
      {
-      "id": "oY2B1pjg",
+      "id": "2gvRmQXx",
       "type": "embedded"
      }
     ]
@@ -9411,35 +9690,11 @@
       "type": "embedded"
      },
      {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
       "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
       "type": "embedded"
      },
      {
@@ -9448,6 +9703,14 @@
      },
      {
       "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
       "type": "embedded"
      },
      {
@@ -9463,7 +9726,23 @@
       "type": "embedded"
      },
      {
+      "id": "Aqlf1Shp",
+      "type": "embedded"
+     },
+     {
       "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
       "type": "embedded"
      }
     ]
@@ -9490,6 +9769,50 @@
     ],
     "deps": [
      {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "Aqlf1Shp",
+      "type": "embedded"
+     },
+     {
+      "id": "u6dRKJwZ",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
       "id": "qthuEuVy",
       "type": "embedded"
      },
@@ -9498,55 +9821,11 @@
       "type": "embedded"
      },
      {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "GchcoXML",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
       "id": "NNAgCjsB",
       "type": "embedded"
      },
      {
       "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "u6dRKJwZ",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
       "type": "embedded"
      }
     ]
@@ -9573,7 +9852,23 @@
     ],
     "deps": [
      {
+      "id": "u58R1TMW",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
       "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
       "type": "embedded"
      },
      {
@@ -9582,6 +9877,10 @@
      },
      {
       "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
       "type": "embedded"
      },
      {
@@ -9594,26 +9893,6 @@
      },
      {
       "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
       "type": "embedded"
      },
      {
@@ -9660,7 +9939,23 @@
       "type": "embedded"
      },
      {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "u6dRKJwZ",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
       "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
       "type": "embedded"
      },
      {
@@ -9684,6 +9979,10 @@
       "type": "embedded"
      },
      {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
       "id": "u58R1TMW",
       "type": "embedded"
      },
@@ -9693,26 +9992,6 @@
      },
      {
       "id": "BVzZfTc1",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "u6dRKJwZ",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
       "type": "embedded"
      }
     ]
@@ -9739,7 +10018,15 @@
     ],
     "deps": [
      {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
       "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "u6dRKJwZ",
       "type": "embedded"
      },
      {
@@ -9747,11 +10034,27 @@
       "type": "embedded"
      },
      {
+      "id": "Aqlf1Shp",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
       "id": "2gvRmQXx",
       "type": "embedded"
      },
      {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
       "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
       "type": "embedded"
      },
      {
@@ -9772,30 +10075,6 @@
      },
      {
       "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "u6dRKJwZ",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
       "type": "embedded"
      }
     ]
@@ -9834,26 +10113,6 @@
       "type": "embedded"
      },
      {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "td2vmZqO",
-      "type": "embedded"
-     },
-     {
       "id": "u6dRKJwZ",
       "type": "embedded"
      },
@@ -9870,6 +10129,18 @@
       "type": "embedded"
      },
      {
+      "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
       "id": "GchcoXML",
       "type": "embedded"
      },
@@ -9878,7 +10149,15 @@
       "type": "embedded"
      },
      {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
       "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "td2vmZqO",
       "type": "embedded"
      },
      {
@@ -9909,27 +10188,15 @@
     ],
     "deps": [
      {
+      "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
       "id": "qthuEuVy",
       "type": "embedded"
      },
      {
       "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "BVzZfTc1",
       "type": "embedded"
      },
      {
@@ -9941,7 +10208,15 @@
       "type": "embedded"
      },
      {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
       "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
       "type": "embedded"
      },
      {
@@ -9950,6 +10225,10 @@
      },
      {
       "id": "u6dRKJwZ",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
       "type": "embedded"
      },
      {
@@ -9996,51 +10275,11 @@
     ],
     "deps": [
      {
-      "id": "qthuEuVy",
-      "type": "embedded"
-     },
-     {
-      "id": "u6dRKJwZ",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "1eAoo2KR",
-      "type": "embedded"
-     },
-     {
-      "id": "s93iojuG",
-      "type": "embedded"
-     },
-     {
-      "id": "u58R1TMW",
-      "type": "embedded"
-     },
-     {
-      "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "td2vmZqO",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
-      "type": "embedded"
-     },
-     {
-      "id": "Aqlf1Shp",
-      "type": "embedded"
-     },
-     {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
       "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
       "type": "embedded"
      },
      {
@@ -10048,7 +10287,19 @@
       "type": "embedded"
      },
      {
-      "id": "oY2B1pjg",
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "Aqlf1Shp",
+      "type": "embedded"
+     },
+     {
+      "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
+      "id": "u58R1TMW",
       "type": "embedded"
      },
      {
@@ -10057,6 +10308,34 @@
      },
      {
       "id": "BVzZfTc1",
+      "type": "embedded"
+     },
+     {
+      "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "u6dRKJwZ",
+      "type": "embedded"
+     },
+     {
+      "id": "s93iojuG",
+      "type": "embedded"
+     },
+     {
+      "id": "qthuEuVy",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
+      "type": "embedded"
+     },
+     {
+      "id": "td2vmZqO",
       "type": "embedded"
      }
     ]
@@ -10087,35 +10366,7 @@
       "type": "embedded"
      },
      {
-      "id": "NNAgCjsB",
-      "type": "embedded"
-     },
-     {
-      "id": "3qAYkBMB",
-      "type": "embedded"
-     },
-     {
-      "id": "sk9rgfiA",
-      "type": "embedded"
-     },
-     {
-      "id": "oY2B1pjg",
-      "type": "embedded"
-     },
-     {
-      "id": "GchcoXML",
-      "type": "embedded"
-     },
-     {
-      "id": "QEF20av3",
-      "type": "embedded"
-     },
-     {
-      "id": "2gvRmQXx",
-      "type": "embedded"
-     },
-     {
-      "id": "4I1XuqiY",
+      "id": "qthuEuVy",
       "type": "embedded"
      },
      {
@@ -10123,7 +10374,19 @@
       "type": "embedded"
      },
      {
+      "id": "sk9rgfiA",
+      "type": "embedded"
+     },
+     {
       "id": "1eAoo2KR",
+      "type": "embedded"
+     },
+     {
+      "id": "oY2B1pjg",
+      "type": "embedded"
+     },
+     {
+      "id": "NNAgCjsB",
       "type": "embedded"
      },
      {
@@ -10135,15 +10398,31 @@
       "type": "embedded"
      },
      {
+      "id": "GchcoXML",
+      "type": "embedded"
+     },
+     {
       "id": "Aqlf1Shp",
       "type": "embedded"
      },
      {
-      "id": "qthuEuVy",
+      "id": "BVzZfTc1",
       "type": "embedded"
      },
      {
-      "id": "BVzZfTc1",
+      "id": "QEF20av3",
+      "type": "embedded"
+     },
+     {
+      "id": "2gvRmQXx",
+      "type": "embedded"
+     },
+     {
+      "id": "3qAYkBMB",
+      "type": "embedded"
+     },
+     {
+      "id": "4I1XuqiY",
       "type": "embedded"
      }
     ]
@@ -10480,41 +10759,11 @@
   ]
  },
  "libs": {
-  "NNAgCjsB": {
-   "slug": "entityculling",
-   "title": "Entity Culling",
+  "NRjRiSSD": {
+   "slug": "memoryleakfix",
+   "title": "Memory Leak Fix",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp"
-  },
-  "3IuO68q1": {
-   "slug": "puzzle",
-   "title": "Puzzle",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/3IuO68q1/7f24e545ac7779557dfffb89b6e0981d0c2d4a7e_96.webp"
-  },
-  "2gvRmQXx": {
-   "slug": "radium",
-   "title": "Radium",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/2gvRmQXx/e5a1a0496ad3cf36b951348fa1d6fb0511c2ec96_96.webp"
-  },
-  "s93iojuG": {
-   "slug": "conquest-reforged",
-   "title": "Conquest Reforged",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/s93iojuG/2da244aa76b8ff0be2a39c77d8eaea09fade5b55_96.webp"
-  },
-  "nfn13YXA": {
-   "slug": "rei",
-   "title": "Roughly Enough Items (REI)",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp"
-  },
-  "q29DWqht": {
-   "slug": "conquestrecipes",
-   "title": "Conquest Recipes",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/q29DWqht/18b0ccdb197e50306ec2f9a8b9574d4fa7dd88fe_96.webp"
+   "icon": "https://cdn.modrinth.com/data/NRjRiSSD/a279c19f9c3574339fa90f675aa8a94f8f6cff92_96.webp"
   },
   "u58R1TMW": {
    "slug": "connector",
@@ -10522,203 +10771,41 @@
    "type": "mod",
    "icon": "https://cdn.modrinth.com/data/u58R1TMW/cc0775e1d038b26b7c91144fe4c5ee3b21d3a6a3_96.webp"
   },
-  "90wM2vXN": {
-   "slug": "ardagrass",
-   "title": "ArdaGrass",
+  "iG6ZHsUV": {
+   "slug": "cull-less-leaves",
+   "title": "Cull Less Leaves",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/90wM2vXN/377e452c91559115f0482f83b9df53a4839f4fa3_96.webp"
+   "icon": "https://cdn.modrinth.com/data/iG6ZHsUV/icon.png"
   },
-  "QEF20av3": {
-   "slug": "forgeskyboxes",
-   "title": "ForgeSkyboxes",
+  "ndV543Q3": {
+   "slug": "neoculus",
+   "title": "NeOculus",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/QEF20av3/1991a8a83726fa61db0a56cd6c7fa7d1f1946bb0_96.webp"
-  },
-  "oY2B1pjg": {
-   "slug": "rubidium-extra",
-   "title": "Embeddium (Rubidium) Extra",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/oY2B1pjg/e21509d986b82e5a09e46682afd7644ce119cc26_96.webp"
-  },
-  "Xs0XTOVv": {
-   "slug": "distanthorizonsapi",
-   "title": "Distant Horizons API",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/Xs0XTOVv/4a72fb105e84c2c8ba208005bf1599ce3ab94faf_96.webp"
-  },
-  "Bh37bMuy": {
-   "slug": "reeses-sodium-options",
-   "title": "Reese's Sodium Options",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/Bh37bMuy/icon.png"
-  },
-  "WwbubTsV": {
-   "slug": "yosbr",
-   "title": "Your Options Shall Be Respected (YOSBR)",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/WwbubTsV/08ee1a97db9303b646e7464f55949735cf57e6e8_96.webp"
-  },
-  "NRjRiSSD": {
-   "slug": "memoryleakfix",
-   "title": "Memory Leak Fix",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/NRjRiSSD/a279c19f9c3574339fa90f675aa8a94f8f6cff92_96.webp"
-  },
-  "1eAoo2KR": {
-   "slug": "yacl",
-   "title": "YetAnotherConfigLib (YACL)",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp"
-  },
-  "kCpssoSb": {
-   "slug": "fastload",
-   "title": "Fastload",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/kCpssoSb/47742fe96d19cdad9a3eb6a73bd9c7c1547fb4ad.png"
-  },
-  "YL57xq9U": {
-   "slug": "iris",
-   "title": "Iris Shaders",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp"
-  },
-  "JuksLGBQ": {
-   "slug": "optigui",
-   "title": "OptiGUI",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp"
-  },
-  "ohNO6lps": {
-   "slug": "forge-config-api-port",
-   "title": "Forge Config API Port",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp"
-  },
-  "uLbm7CG6": {
-   "slug": "language-reload",
-   "title": "Language Reload",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png"
-  },
-  "PRN43VSY": {
-   "slug": "animatica",
-   "title": "Animatica",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/PRN43VSY/a3e7ee6b63650e8ec58b78e9348e5e64d7ccad89_96.webp"
-  },
-  "AANobbMI": {
-   "slug": "sodium",
-   "title": "Sodium",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp"
-  },
-  "uXXizFIs": {
-   "slug": "ferrite-core",
-   "title": "FerriteCore",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp"
-  },
-  "m5T5xmUy": {
-   "slug": "bettergrassify",
-   "title": "BetterGrassify",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/m5T5xmUy/a69f6abbc0c2007e7b630f55f797c505c23c11f5_96.webp"
-  },
-  "lS2PKjpV": {
-   "slug": "vanadium",
-   "title": "Vanadium",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/lS2PKjpV/7751638b6f7cede9c5ccbfea6a98bb5f6322a3ee_96.webp"
-  },
-  "1IjD5062": {
-   "slug": "continuity",
-   "title": "Continuity",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/1IjD5062/icon.png"
-  },
-  "GchcoXML": {
-   "slug": "oculus",
-   "title": "Oculus",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/GchcoXML/09ef853cdfd3d467dead4faef37102535a2185d5_96.webp"
-  },
-  "qthuEuVy": {
-   "slug": "cull-less-leaves-reforged",
-   "title": "Cull Less Leaves Reforged",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/qthuEuVy/c89e3ec490b4999fda762b996c59cbdc8b76834f_96.webp"
-  },
-  "uCdwusMi": {
-   "slug": "distanthorizons",
-   "title": "Distant Horizons",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/uCdwusMi/e716cda9bb568b5373ff76e363fb4c6d7278fba6_96.webp"
-  },
-  "lhGA9TYQ": {
-   "slug": "architectury-api",
-   "title": "Architectury API",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp"
-  },
-  "mOgUt4GM": {
-   "slug": "modmenu",
-   "title": "Mod Menu",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png"
-  },
-  "hvFnDODi": {
-   "slug": "lazydfu",
-   "title": "LazyDFU",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/hvFnDODi/48fa17d2335d565ac51cd9d75b3755cee061e409_96.webp"
-  },
-  "BVzZfTc1": {
-   "slug": "entitytexturefeatures",
-   "title": "[ETF] Entity Texture Features",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp"
-  },
-  "otVJckYQ": {
-   "slug": "cit-resewn",
-   "title": "CIT Resewn",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/otVJckYQ/4d29d9564b0ec6e21841097527c0b489dcc6a318_96.webp"
-  },
-  "V4IQxkZC": {
-   "slug": "colormatic",
-   "title": "Colormatic",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/V4IQxkZC/icon.png"
-  },
-  "8shC1gFX": {
-   "slug": "betterf3",
-   "title": "BetterF3",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/8shC1gFX/icon.png"
-  },
-  "FWumhS4T": {
-   "slug": "smoothboot-fabric",
-   "title": "Smooth Boot (Fabric)",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/FWumhS4T/8bc759cd38a6da3321091d07b958a74d69d4ad4e_96.webp"
-  },
-  "Orvt0mRa": {
-   "slug": "indium",
-   "title": "Indium",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/Orvt0mRa/13f4ab01fac350702ba20871c9f964064073a5e2_96.webp"
-  },
-  "u6dRKJwZ": {
-   "slug": "jei",
-   "title": "Just Enough Items (JEI)",
-   "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp"
+   "icon": "https://cdn.modrinth.com/data/ndV543Q3/605a00fb582a4f05393d586e21e29671f96af784_96.webp"
   },
   "H8CaAYZC": {
    "slug": "starlight",
    "title": "Starlight (Fabric)",
    "type": "mod",
    "icon": "https://cdn.modrinth.com/data/H8CaAYZC/aa11bf788b9893370ff1e26af1c275dfd7590c59_96.webp"
+  },
+  "sk9rgfiA": {
+   "slug": "embeddium",
+   "title": "Embeddium",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/sk9rgfiA/55f9c50284f8abbbe2a485abfd6a16209201e451_96.webp"
+  },
+  "eXts2L7r": {
+   "slug": "placeholder-api",
+   "title": "Text Placeholder API",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/eXts2L7r/e9c9990896e6422bffc5f73d2c41b8f077348f83.png"
+  },
+  "q29DWqht": {
+   "slug": "conquestrecipes",
+   "title": "Conquest Recipes",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/q29DWqht/18b0ccdb197e50306ec2f9a8b9574d4fa7dd88fe_96.webp"
   },
   "PtjYWJkn": {
    "slug": "sodium-extra",
@@ -10732,41 +10819,71 @@
    "type": "mod",
    "icon": "https://cdn.modrinth.com/data/3qAYkBMB/828636188cd2427eb1158dd1e0bddd42d318ccbf_96.webp"
   },
-  "4I1XuqiY": {
-   "slug": "entity-model-features",
-   "title": "[EMF] Entity Model Features",
+  "QEF20av3": {
+   "slug": "forgeskyboxes",
+   "title": "ForgeSkyboxes",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/4I1XuqiY/6e5bbd0d06b1741bfdab6c0cfab6de8fdaf0064c_96.webp"
+   "icon": "https://cdn.modrinth.com/data/QEF20av3/1991a8a83726fa61db0a56cd6c7fa7d1f1946bb0_96.webp"
   },
-  "gvQqBUqZ": {
-   "slug": "lithium",
-   "title": "Lithium",
+  "oY2B1pjg": {
+   "slug": "rubidium-extra",
+   "title": "Embeddium (Rubidium) Extra",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/gvQqBUqZ/bcc8686c13af0143adf4285d741256af824f70b7_96.webp"
+   "icon": "https://cdn.modrinth.com/data/oY2B1pjg/e21509d986b82e5a09e46682afd7644ce119cc26_96.webp"
   },
-  "sk9rgfiA": {
-   "slug": "embeddium",
-   "title": "Embeddium",
+  "codAaoxh": {
+   "slug": "midnightlib",
+   "title": "MidnightLib",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/sk9rgfiA/55f9c50284f8abbbe2a485abfd6a16209201e451_96.webp"
+   "icon": "https://cdn.modrinth.com/data/codAaoxh/76ce92742fea39dadbf9a68a389b4690f10ebd52_96.webp"
   },
-  "iG6ZHsUV": {
-   "slug": "cull-less-leaves",
-   "title": "Cull Less Leaves",
+  "GchcoXML": {
+   "slug": "oculus",
+   "title": "Oculus",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/iG6ZHsUV/icon.png"
+   "icon": "https://cdn.modrinth.com/data/GchcoXML/09ef853cdfd3d467dead4faef37102535a2185d5_96.webp"
   },
-  "Ha28R6CL": {
-   "slug": "fabric-language-kotlin",
-   "title": "Fabric Language Kotlin",
+  "uXXizFIs": {
+   "slug": "ferrite-core",
+   "title": "FerriteCore",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp"
+   "icon": "https://cdn.modrinth.com/data/uXXizFIs/222a126f26f8f9ae1eb339f3b767677f18bff31f_96.webp"
   },
-  "YBz7DOs8": {
-   "slug": "nuit",
-   "title": "Nuit",
+  "YL57xq9U": {
+   "slug": "iris",
+   "title": "Iris Shaders",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/YBz7DOs8/a3f83fe38d8de6243891693840c6b1b064757bfe_96.webp"
+   "icon": "https://cdn.modrinth.com/data/YL57xq9U/18d0e7f076d3d6ed5bedd472b853909aac5da202_96.webp"
+  },
+  "mOgUt4GM": {
+   "slug": "modmenu",
+   "title": "Mod Menu",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/mOgUt4GM/5a20ed1450a0e1e79a1fe04e61bb4e5878bf1d20.png"
+  },
+  "Aqlf1Shp": {
+   "slug": "forgified-fabric-api",
+   "title": "Forgified Fabric API",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/Aqlf1Shp/bcdcfed483b0365807f75181eea89b7960cd3b1b_96.webp"
+  },
+  "u6dRKJwZ": {
+   "slug": "jei",
+   "title": "Just Enough Items (JEI)",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/u6dRKJwZ/4a3f18ac0d096c9f8e9176984c44be4e58f94c89_96.webp"
+  },
+  "JuksLGBQ": {
+   "slug": "optigui",
+   "title": "OptiGUI",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/JuksLGBQ/5e7e96524f7a7bcd8fb8936da34f8a26fb5c6a41_96.webp"
+  },
+  "nfn13YXA": {
+   "slug": "rei",
+   "title": "Roughly Enough Items (REI)",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/nfn13YXA/54ac5daa4166011bae713448e84413987316433a_96.webp"
   },
   "td2vmZqO": {
    "slug": "conquest-reforged-resource-pack",
@@ -10774,17 +10891,59 @@
    "type": "resourcepack",
    "icon": "https://cdn.modrinth.com/data/td2vmZqO/fd2fd2cfbb2438ff130e350fa2997d1c061099ab_96.webp"
   },
-  "5ZwdcRci": {
-   "slug": "immediatelyfast",
-   "title": "ImmediatelyFast",
+  "djj6SN9J": {
+   "slug": "westeroscontinuity",
+   "title": "WesterosContinuity",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp"
+   "icon": "https://cdn.modrinth.com/data/djj6SN9J/56da702ec3136f2016de58e7b617f2e580a1ce87.png"
   },
-  "P7dR8mSH": {
-   "slug": "fabric-api",
-   "title": "Fabric API",
+  "Bh37bMuy": {
+   "slug": "reeses-sodium-options",
+   "title": "Reese's Sodium Options",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png"
+   "icon": "https://cdn.modrinth.com/data/Bh37bMuy/icon.png"
+  },
+  "Orvt0mRa": {
+   "slug": "indium",
+   "title": "Indium",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/Orvt0mRa/13f4ab01fac350702ba20871c9f964064073a5e2_96.webp"
+  },
+  "8shC1gFX": {
+   "slug": "betterf3",
+   "title": "BetterF3",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/8shC1gFX/icon.png"
+  },
+  "YBz7DOs8": {
+   "slug": "nuit",
+   "title": "Nuit",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/YBz7DOs8/a3f83fe38d8de6243891693840c6b1b064757bfe_96.webp"
+  },
+  "1IjD5062": {
+   "slug": "continuity",
+   "title": "Continuity",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/1IjD5062/icon.png"
+  },
+  "hvFnDODi": {
+   "slug": "lazydfu",
+   "title": "LazyDFU",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/hvFnDODi/48fa17d2335d565ac51cd9d75b3755cee061e409_96.webp"
+  },
+  "AANobbMI": {
+   "slug": "sodium",
+   "title": "Sodium",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/AANobbMI/295862f4724dc3f78df3447ad6072b2dcd3ef0c9_96.webp"
+  },
+  "3IuO68q1": {
+   "slug": "puzzle",
+   "title": "Puzzle",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/3IuO68q1/7f24e545ac7779557dfffb89b6e0981d0c2d4a7e_96.webp"
   },
   "9s6osm5g": {
    "slug": "cloth-config",
@@ -10792,11 +10951,167 @@
    "type": "mod",
    "icon": "https://cdn.modrinth.com/data/9s6osm5g/ed8a2316cbb6f4fc5f510e8e13a59a85cbbbff4d_96.webp"
   },
-  "Aqlf1Shp": {
-   "slug": "forgified-fabric-api",
-   "title": "Forgified Fabric API",
+  "V4IQxkZC": {
+   "slug": "colormatic",
+   "title": "Colormatic",
    "type": "mod",
-   "icon": "https://cdn.modrinth.com/data/Aqlf1Shp/bcdcfed483b0365807f75181eea89b7960cd3b1b_96.webp"
+   "icon": "https://cdn.modrinth.com/data/V4IQxkZC/icon.png"
+  },
+  "4I1XuqiY": {
+   "slug": "entity-model-features",
+   "title": "[EMF] Entity Model Features",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/4I1XuqiY/6e5bbd0d06b1741bfdab6c0cfab6de8fdaf0064c_96.webp"
+  },
+  "FWumhS4T": {
+   "slug": "smoothboot-fabric",
+   "title": "Smooth Boot (Fabric)",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/FWumhS4T/8bc759cd38a6da3321091d07b958a74d69d4ad4e_96.webp"
+  },
+  "BVzZfTc1": {
+   "slug": "entitytexturefeatures",
+   "title": "[ETF] Entity Texture Features",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/BVzZfTc1/af683d206d50b05258d865b0d6e4aa2f2cee12f2_96.webp"
+  },
+  "90wM2vXN": {
+   "slug": "ardagrass",
+   "title": "ArdaGrass",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/90wM2vXN/377e452c91559115f0482f83b9df53a4839f4fa3_96.webp"
+  },
+  "lS2PKjpV": {
+   "slug": "vanadium",
+   "title": "Vanadium",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/lS2PKjpV/7751638b6f7cede9c5ccbfea6a98bb5f6322a3ee_96.webp"
+  },
+  "uLbm7CG6": {
+   "slug": "language-reload",
+   "title": "Language Reload",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/uLbm7CG6/9cae8ec18cac3b1cc6ef1efa239f381d669264e6.png"
+  },
+  "qthuEuVy": {
+   "slug": "cull-less-leaves-reforged",
+   "title": "Cull Less Leaves Reforged",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/qthuEuVy/c89e3ec490b4999fda762b996c59cbdc8b76834f_96.webp"
+  },
+  "NNAgCjsB": {
+   "slug": "entityculling",
+   "title": "Entity Culling",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/NNAgCjsB/7873452d6cede4daed12da3d7d8c193ab88b4fd6_96.webp"
+  },
+  "ohNO6lps": {
+   "slug": "forge-config-api-port",
+   "title": "Forge Config API Port",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/ohNO6lps/cb3b942cc18a66a0f35f802e004713f134e46cc2_96.webp"
+  },
+  "s93iojuG": {
+   "slug": "conquest-reforged",
+   "title": "Conquest Reforged",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/s93iojuG/2da244aa76b8ff0be2a39c77d8eaea09fade5b55_96.webp"
+  },
+  "lhGA9TYQ": {
+   "slug": "architectury-api",
+   "title": "Architectury API",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/lhGA9TYQ/05fe3a61c28faaccaec3533b92e1b321edde7bf6_96.webp"
+  },
+  "Xs0XTOVv": {
+   "slug": "distanthorizonsapi",
+   "title": "Distant Horizons API",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/Xs0XTOVv/4a72fb105e84c2c8ba208005bf1599ce3ab94faf_96.webp"
+  },
+  "PRN43VSY": {
+   "slug": "animatica",
+   "title": "Animatica",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/PRN43VSY/a3e7ee6b63650e8ec58b78e9348e5e64d7ccad89_96.webp"
+  },
+  "fYcVkuT5": {
+   "slug": "conquests-medieval-armors-and-weapons",
+   "title": "Conquest's Medieval Armors and Weapons",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/fYcVkuT5/661267d454517293d44b713e2a6e6e3860c17dff.png"
+  },
+  "Ha28R6CL": {
+   "slug": "fabric-language-kotlin",
+   "title": "Fabric Language Kotlin",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/Ha28R6CL/72c3d74aeb665e45aea93a945a01474cbce3b7da_96.webp"
+  },
+  "kCpssoSb": {
+   "slug": "fastload",
+   "title": "Fastload",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/kCpssoSb/47742fe96d19cdad9a3eb6a73bd9c7c1547fb4ad.png"
+  },
+  "1eAoo2KR": {
+   "slug": "yacl",
+   "title": "YetAnotherConfigLib (YACL)",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/1eAoo2KR/08c0cd32515e260f4bb20bbc0696510041523f9a_96.webp"
+  },
+  "m5T5xmUy": {
+   "slug": "bettergrassify",
+   "title": "BetterGrassify",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/m5T5xmUy/a69f6abbc0c2007e7b630f55f797c505c23c11f5_96.webp"
+  },
+  "7zlUOZvb": {
+   "slug": "azurelib",
+   "title": "AzureLib",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/7zlUOZvb/8b2cb16452c1d3bb33574519a6f5cf4ce86f13a3_96.webp"
+  },
+  "2gvRmQXx": {
+   "slug": "radium",
+   "title": "Radium",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/2gvRmQXx/e5a1a0496ad3cf36b951348fa1d6fb0511c2ec96_96.webp"
+  },
+  "otVJckYQ": {
+   "slug": "cit-resewn",
+   "title": "CIT Resewn",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/otVJckYQ/4d29d9564b0ec6e21841097527c0b489dcc6a318_96.webp"
+  },
+  "WwbubTsV": {
+   "slug": "yosbr",
+   "title": "Your Options Shall Be Respected (YOSBR)",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/WwbubTsV/08ee1a97db9303b646e7464f55949735cf57e6e8_96.webp"
+  },
+  "5ZwdcRci": {
+   "slug": "immediatelyfast",
+   "title": "ImmediatelyFast",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/5ZwdcRci/e57b6b451425692ac17ad322d5e14bea686a383a_96.webp"
+  },
+  "uCdwusMi": {
+   "slug": "distanthorizons",
+   "title": "Distant Horizons",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/uCdwusMi/e716cda9bb568b5373ff76e363fb4c6d7278fba6_96.webp"
+  },
+  "gvQqBUqZ": {
+   "slug": "lithium",
+   "title": "Lithium",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/gvQqBUqZ/bcc8686c13af0143adf4285d741256af824f70b7_96.webp"
+  },
+  "P7dR8mSH": {
+   "slug": "fabric-api",
+   "title": "Fabric API",
+   "type": "mod",
+   "icon": "https://cdn.modrinth.com/data/P7dR8mSH/icon.png"
   }
  }
 }
